@@ -1,0 +1,1562 @@
+{
+  "home": {
+    "quickLinks": [
+      {
+        "id": "services",
+        "title": "أحتاج خدمة",
+        "href": "services.html"
+      },
+      {
+        "id": "providers",
+        "title": "أبحث عن مختص",
+        "href": "professionals.html"
+      },
+      {
+        "id": "products",
+        "title": "أشتري منتجاً",
+        "href": "products.html"
+      },
+      {
+        "id": "equipment",
+        "title": "أستأجر معدات",
+        "href": "equipment.html"
+      },
+      {
+        "id": "customization",
+        "title": "أصمّم طلباً",
+        "href": "customize.html"
+      },
+      {
+        "id": "plan",
+        "title": "أجهّز مساحتي",
+        "href": "space-planner.html",
+        "displayTitle": "أجهّز مشروعاً"
+      }
+    ],
+    "suggestedSearches": [
+      "خزائن",
+      "صيانة",
+      "ليزر"
+    ],
+    "suggestedSearchLabels": {
+      "خزائن": "تفصيل خزائن بلوط",
+      "صيانة": "صيانة الشبكات",
+      "ليزر": "حدادة وقص ليزري"
+    }
+  },
+  "cities": [
+    {
+      "id": "nablus",
+      "name": "نابلس"
+    },
+    {
+      "id": "ramallah",
+      "name": "رام الله"
+    },
+    {
+      "id": "hebron",
+      "name": "الخليل"
+    },
+    {
+      "id": "jerusalem",
+      "name": "القدس"
+    },
+    {
+      "id": "bethlehem",
+      "name": "بيت لحم"
+    },
+    {
+      "id": "jenin",
+      "name": "جنين"
+    },
+    {
+      "id": "ramallah-albireh",
+      "name": "رام الله والبيرة"
+    }
+  ],
+  "categories": [
+    {
+      "id": "service-carpentry",
+      "type": "service",
+      "value": "carpentry",
+      "name": "نجارة وأثاث",
+      "filterLabel": "نجارة وأثاث معماري"
+    },
+    {
+      "id": "service-maintenance",
+      "type": "service",
+      "value": "maintenance",
+      "name": "صيانة وتجهيز",
+      "filterLabel": "صيانة وتجهيز متكامل"
+    },
+    {
+      "id": "service-design-media",
+      "type": "service",
+      "value": "design-media",
+      "name": "تصميم وميديا",
+      "filterLabel": "تصميم وميديا وإنتاج"
+    },
+    {
+      "id": "service-bespoke",
+      "type": "service",
+      "value": "bespoke",
+      "name": "تصنيع حسب الطلب",
+      "filterLabel": "تصنيع حرفي حسب الطلب"
+    },
+    {
+      "id": "product-furniture",
+      "type": "product",
+      "value": "furniture",
+      "name": "أثاث"
+    },
+    {
+      "id": "product-ceramics",
+      "type": "product",
+      "value": "ceramics",
+      "name": "فخار"
+    },
+    {
+      "id": "product-accessories",
+      "type": "product",
+      "value": "accessories",
+      "name": "إكسسوارات"
+    },
+    {
+      "id": "product-lighting",
+      "type": "product",
+      "value": "lighting",
+      "name": "إضاءة"
+    },
+    {
+      "id": "product-textiles",
+      "type": "product",
+      "value": "textiles",
+      "name": "منسوجات"
+    },
+    {
+      "id": "equipment-cutting",
+      "type": "equipment",
+      "value": "cutting",
+      "name": "قطع وتشكيل"
+    },
+    {
+      "id": "equipment-measuring",
+      "type": "equipment",
+      "value": "measuring",
+      "name": "قياس"
+    },
+    {
+      "id": "equipment-painting",
+      "type": "equipment",
+      "value": "painting",
+      "name": "دهان"
+    },
+    {
+      "id": "equipment-photography",
+      "type": "equipment",
+      "value": "photography",
+      "name": "تصوير"
+    },
+    {
+      "id": "equipment-cleaning",
+      "type": "equipment",
+      "value": "cleaning",
+      "name": "تنظيف"
+    },
+    {
+      "id": "inspiration-desk",
+      "type": "inspiration",
+      "value": "desk",
+      "name": "مكاتب"
+    },
+    {
+      "id": "inspiration-table",
+      "type": "inspiration",
+      "value": "table",
+      "name": "طاولات"
+    }
+  ],
+  "services": [
+    {
+      "id": "srv-02",
+      "category": "carpentry",
+      "name": "تفصيل مطابخ حديثة وخزائن مدمجة",
+      "city": "رام الله والبيرة",
+      "description": "تصميم وتفصيل خزائن للمطابخ والمساحات الجدارية، مع اختيار الخشب والتشطيب وتوزيع وحدات التخزين حسب المساحة.",
+      "imageAlt": "مطبخ حديث بخزائن خشبية مدمجة",
+      "price": 750,
+      "priceLabel": "من ٧٥٠ ₪ / م²",
+      "added": "2026-09-12",
+      "included": [
+        "معاينة المقاسات واقتراح توزيع الخزائن.",
+        "تفصيل الخزائن وتركيبها وفق المخطط."
+      ],
+      "excluded": [
+        "الأجهزة الكهربائية والتمديدات الصحية.",
+        "تفكيك المطبخ القديم أو ترحيله."
+      ],
+      "preparation": [
+        "مقاسات الجدران ومواقع الأبواب والنوافذ.",
+        "صورة للمطبخ ونوع التشطيب المفضل."
+      ],
+      "costFactors": [
+        "نوع الخشب والسماكة.",
+        "عدد الأدراج ونوع المفصلات."
+      ],
+      "categoryLabel": "نجارة وأثاث",
+      "currency": "ILS",
+      "imagePath": "/images/services/srv-02.webp",
+      "providerIds": [
+        "pro-01",
+        "pro-02"
+      ],
+      "gallery": [
+        "/images/services/srv-02.webp"
+      ],
+      "skill": "أعمال الخشب",
+      "detailName": "تفصيل مطابخ حديثة وخزائن مدمجة",
+      "detailSummary": "تصميم وتفصيل خزائن للمطابخ والمساحات الجدارية، مع اختيار الخشب والتشطيب وتوزيع وحدات التخزين حسب المساحة.",
+      "detailPrice": "من ٧٥٠ ₪ / م²"
+    },
+    {
+      "id": "srv-01",
+      "category": "bespoke",
+      "name": "تفصيل طاولات ريزن وخشب طبيعي",
+      "city": "نابلس",
+      "description": "تفصيل طاولة خشبية للطعام أو الاجتماعات، باستخدام عروق الخشب الطبيعي والريزن مع قواعد حسب المقاس.",
+      "imageAlt": "طاولة من الخشب الطبيعي والريزن داخل ورشة",
+      "price": null,
+      "priceLabel": "بحسب المقاس والتصميم",
+      "added": "2026-09-22",
+      "included": [
+        "مراجعة المقاس واختيار الخشب ولون الريزن.",
+        "تفصيل السطح والقواعد ومعالجة سطح الطاولة."
+      ],
+      "excluded": [
+        "الكراسي والملحقات.",
+        "تعديل أرضية الموقع أو مداخله."
+      ],
+      "preparation": [
+        "طول وعرض الطاولة ومقاس الغرفة.",
+        "الاستخدام المتوقع وصورة مرجعية لو متاحة."
+      ],
+      "costFactors": [
+        "نوع الخشب وسماكة السطح.",
+        "كمية الريزن وتصميم القواعد."
+      ],
+      "categoryLabel": "تصنيع حسب الطلب",
+      "currency": "ILS",
+      "imagePath": "/images/services/srv-01.webp",
+      "providerIds": [
+        "pro-01",
+        "pro-02",
+        "pro-03"
+      ],
+      "gallery": [
+        "/images/services/srv-01.webp",
+        "/images/services/wood-workbench.webp",
+        "/images/services/wood-grain.webp",
+        "/images/services/wood-table.webp"
+      ],
+      "skill": "حرفة الريزن المعاصر",
+      "detailName": "تفصيل وتجهيز طاولات خشب صلب مخصصة",
+      "detailSummary": "صياغة دقيقة لقطع أثاث فريدة تُصنع يدوياً من جذوع الأخشاب الطبيعية الصلبة المختارة بعناية، مع معالجات سطحية مستدامة تحافظ على عروق الخشب وهويته للأجيال القادمة.",
+      "detailPrice": "٢٬٤٠٠ – ٧٬٨٠٠ ₪ تقريباً",
+      "tableGuide": {
+        "steps": [
+          {
+            "title": "معاينة وتدقيق المقاسات",
+            "description": "زيارة ميدانية أو استشارة رقمية ثلاثية الأبعاد للتأكد من انسيابية الحركة داخل الفراغ ومناسبة أبعاد الطاولة."
+          },
+          {
+            "title": "اختيار نوع الخشب الفاخر",
+            "description": "عينات حية بين يديك للاختيار بين السنديان الأوروبي، الجوز الأمريكي الغامق، الزان المقوى، أو التيك."
+          },
+          {
+            "title": "الدهان ومعالجة السطح الواقية",
+            "description": "معالجة بطبقات زيوت شمعية طبيعية عازلة للسوائل والحرارة بدرجة لمعان مات أو نصف لامع غير كيميائي."
+          },
+          {
+            "title": "التوصيل والتركيب الاحترافي",
+            "description": "نقل مبطن مقاوم للصدمات، وتركيب القواعد، ووزن الاستقامة التام بأيدي نجارين مختصين داخل موقعك."
+          }
+        ],
+        "preparationCards": [
+          {
+            "title": "أبعاد الغرفة التقريبية",
+            "description": "طول وعرض المساحة المخصصة ومسافة الممرات المحيطة (يفضل ترك ٩٠ سم حول الطاولة للحركة).",
+            "note": "يمكنك قياسها بشريط قياس عادي"
+          },
+          {
+            "title": "الاستخدام المتوقع",
+            "description": "هل القطعة طاولة طعام يومية لعائلة، مكتب تنفيذي، طاولة ضيافة مركزية، أو طاولة اجتماعات عمل؟",
+            "note": "يحدد متانة المعالجة السطحية"
+          },
+          {
+            "title": "فكرة بصرية أو مرجع",
+            "description": "صورة لنمط الحواف المفضلة (حواف طبيعية Live-Edge أو مستقيمة مشطوفة) ولون الطلاء المطلوب.",
+            "note": "توضّح الشكل والتشطيب المطلوب"
+          }
+        ],
+        "costCards": [
+          {
+            "title": "سماكة اللوح",
+            "value": "٣.٥ سم إلى ٧ سم",
+            "note": "تأثير مباشر على حجم الخام"
+          },
+          {
+            "title": "قواعد وأرجل الطاولة",
+            "value": "حديد صناعي / خشب",
+            "note": "تصميم القواعد الهندسية"
+          },
+          {
+            "title": "صعوبة الحواف والنقش",
+            "value": "يدوي دقيق / بسيط",
+            "note": "ساعات العمل الحرفي"
+          },
+          {
+            "title": "نوع التجفيف والمعالجة",
+            "value": "أفران Kiln-Dried",
+            "note": "اختيار طريقة معالجة الخشب"
+          }
+        ]
+      }
+    },
+    {
+      "id": "srv-03",
+      "category": "carpentry",
+      "name": "تجديد وترميم الأثاث الكلاسيكي",
+      "city": "القدس",
+      "description": "ترميم الأثاث الخشبي القديم وتجديد التنجيد والسطوح بما يناسب حالة كل قطعة.",
+      "imageAlt": "حرفي يرمم كرسيًا خشبيًا كلاسيكيًا",
+      "price": null,
+      "priceLabel": "بعد معاينة القطعة",
+      "added": "2026-08-30",
+      "included": [
+        "فحص القطعة وتحديد الأجزاء المتضررة.",
+        "إصلاح الخشب أو تجديد التنجيد حسب الاتفاق."
+      ],
+      "excluded": [
+        "إعادة بناء القطع المفقودة إلا حسب التسعير.",
+        "النقل بين المدن."
+      ],
+      "preparation": [
+        "صور للقطعة ومناطق التلف.",
+        "المقاس ونوع التنجيد المفضل."
+      ],
+      "costFactors": [
+        "عمق التلف ومساحة السطح.",
+        "نوع القماش أو التشطيب."
+      ],
+      "categoryLabel": "نجارة وأثاث",
+      "currency": "ILS",
+      "imagePath": "/images/services/srv-03.webp",
+      "providerIds": [
+        "pro-03",
+        "pro-06"
+      ],
+      "gallery": [
+        "/images/services/srv-03.webp"
+      ],
+      "skill": "ترميم تراثي",
+      "detailName": "تجديد وترميم الأثاث الكلاسيكي",
+      "detailSummary": "ترميم الأثاث الخشبي القديم وتجديد التنجيد والسطوح بما يناسب حالة كل قطعة.",
+      "detailPrice": "بعد معاينة القطعة"
+    },
+    {
+      "id": "srv-04",
+      "category": "maintenance",
+      "name": "تمديد وصيانة الشبكات الداخلية",
+      "city": "رام الله والبيرة",
+      "description": "تأسيس نقاط الشبكة والإنترنت وتنظيم الكوابل، مع اختبار النقاط وتحديد الأعطال داخل الموقع.",
+      "imageAlt": "فني ينظم كوابل الشبكة في خزانة داخلية",
+      "price": 180,
+      "priceLabel": "من ١٨٠ ₪ / نقطة",
+      "added": "2026-09-18",
+      "included": [
+        "مراجعة المسارات وتركيب نقاط الشبكة.",
+        "فحص الكوابل واختبار الاتصال الداخلي."
+      ],
+      "excluded": [
+        "اشتراك الإنترنت والرسوم الشهرية.",
+        "شراء أجهزة الشبكة خارج العرض."
+      ],
+      "preparation": [
+        "مخطط الموقع وعدد النقاط المطلوبة.",
+        "مكان الموجّه أو خزانة الشبكة."
+      ],
+      "costFactors": [
+        "عدد النقاط وطول التمديدات.",
+        "نوع الكابل وسهولة الوصول للمسار."
+      ],
+      "categoryLabel": "صيانة وتجهيز",
+      "currency": "ILS",
+      "imagePath": "/images/services/srv-04.webp",
+      "providerIds": [],
+      "gallery": [
+        "/images/services/srv-04.webp"
+      ],
+      "skill": "حلول البنية التحتية",
+      "detailName": "تمديد وصيانة الشبكات الداخلية",
+      "detailSummary": "تأسيس نقاط الشبكة والإنترنت وتنظيم الكوابل، مع اختبار النقاط وتحديد الأعطال داخل الموقع.",
+      "detailPrice": "من ١٨٠ ₪ / نقطة"
+    },
+    {
+      "id": "srv-05",
+      "category": "design-media",
+      "name": "تصوير منتجات تجارية ومعارض",
+      "city": "الخليل",
+      "description": "جلسات تصوير للمنتجات الحرفية والقطع المعمارية، مناسبة لكتالوجات المتاجر والمعارض الرقمية.",
+      "imageAlt": "استوديو مجهز بإضاءة لتصوير المنتجات",
+      "price": 450,
+      "priceLabel": "من ٤٥٠ ₪ / جلسة",
+      "added": "2026-09-25",
+      "included": [
+        "إعداد الإضاءة والخلفية.",
+        "تصوير المنتجات وتسليم مختارات معدّلة."
+      ],
+      "excluded": [
+        "تصوير الفيديو والمونتاج.",
+        "تكاليف نقل المنتجات أو استئجار موقع إضافي."
+      ],
+      "preparation": [
+        "عدد المنتجات ومقاساتها.",
+        "أمثلة على الأسلوب المطلوب ومقاسات الصور."
+      ],
+      "costFactors": [
+        "عدد القطع واللقطات لكل قطعة.",
+        "مدة الجلسة ودرجة المعالجة."
+      ],
+      "categoryLabel": "تصميم وميديا",
+      "currency": "ILS",
+      "imagePath": "/images/services/srv-05.webp",
+      "providerIds": [
+        "pro-05"
+      ],
+      "gallery": [
+        "/images/services/srv-05.webp"
+      ],
+      "skill": "إنتاج تجاري رقمي",
+      "detailName": "تصوير منتجات تجارية ومعارض",
+      "detailSummary": "جلسات تصوير للمنتجات الحرفية والقطع المعمارية، مناسبة لكتالوجات المتاجر والمعارض الرقمية.",
+      "detailPrice": "من ٤٥٠ ₪ / جلسة"
+    },
+    {
+      "id": "srv-06",
+      "category": "maintenance",
+      "name": "تجهيز إضاءة استوديو وعزل صوتي",
+      "city": "بيت لحم",
+      "description": "تخطيط وتركيب إضاءة الاستوديو ومعالجة الصدى بألواح صوتية تناسب مساحة التسجيل والاستخدام.",
+      "imageAlt": "استوديو بإضاءة سقفية وألواح صوتية",
+      "price": null,
+      "priceLabel": "حسب المخطط الفني",
+      "added": "2026-08-25",
+      "included": [
+        "فحص المساحة واقتراح توزيع الإضاءة.",
+        "تركيب سكك الإضاءة والألواح حسب المخطط."
+      ],
+      "excluded": [
+        "شراء معدات التسجيل.",
+        "تعديل البنية الإنشائية أو تمديدات المبنى الرئيسية."
+      ],
+      "preparation": [
+        "مقاس الغرفة وارتفاع السقف.",
+        "نوع التسجيل وصور مصادر الصوت والإضاءة."
+      ],
+      "costFactors": [
+        "مساحة التغطية ونوع الألواح.",
+        "عدد وحدات الإضاءة وسهولة تثبيتها."
+      ],
+      "categoryLabel": "صيانة وتجهيز",
+      "currency": "ILS",
+      "imagePath": "/images/services/srv-06.webp",
+      "providerIds": [],
+      "gallery": [
+        "/images/services/srv-06.webp"
+      ],
+      "skill": "هندسة بيئات العمل",
+      "detailName": "تجهيز إضاءة استوديو وعزل صوتي",
+      "detailSummary": "تخطيط وتركيب إضاءة الاستوديو ومعالجة الصدى بألواح صوتية تناسب مساحة التسجيل والاستخدام.",
+      "detailPrice": "حسب المخطط الفني"
+    },
+    {
+      "id": "srv-07",
+      "category": "bespoke",
+      "name": "أعمال الحدادة الزخرفية والدربزينات",
+      "city": "الخليل",
+      "description": "تصنيع بوابات ودربزينات معدنية حسب المقاس، مع خيارات للقص الليزري وتشكيل الحديد وطلائه.",
+      "imageAlt": "حرفي يعمل على دربزين حديدي داخل ورشة حدادة",
+      "price": 420,
+      "priceLabel": "من ٤٢٠ ₪ / متر",
+      "added": "2026-09-05",
+      "included": [
+        "تأكيد المقاسات ومراجعة الرسم.",
+        "تشكيل المعدن والطلاء والتركيب حسب الاتفاق."
+      ],
+      "excluded": [
+        "أعمال البناء أو إصلاح الخرسانة.",
+        "معدات تحريك البوابات آليًا."
+      ],
+      "preparation": [
+        "طول المكان وارتفاع الدرابزين.",
+        "صور للموقع والنمط المفضل."
+      ],
+      "costFactors": [
+        "سماكة المعدن وتفاصيل التصميم.",
+        "نوع الطلاء وصعوبة التثبيت."
+      ],
+      "categoryLabel": "تصنيع حسب الطلب",
+      "currency": "ILS",
+      "imagePath": "/images/services/srv-07.webp",
+      "providerIds": [
+        "pro-04"
+      ],
+      "gallery": [
+        "/images/services/srv-07.webp"
+      ],
+      "skill": "حدادة فنية معمارية",
+      "detailName": "أعمال الحدادة الزخرفية والدربزينات",
+      "detailSummary": "تصنيع بوابات ودربزينات معدنية حسب المقاس، مع خيارات للقص الليزري وتشكيل الحديد وطلائه.",
+      "detailPrice": "من ٤٢٠ ₪ / متر"
+    },
+    {
+      "id": "srv-08",
+      "category": "design-media",
+      "name": "مخططات التصميم الداخلي والتنفيذي",
+      "city": "رام الله والبيرة",
+      "description": "إعداد مخططات لتوزيع الأثاث والإنارة والتشطيبات الداخلية، مع مقاسات تساعد الورشة على التنفيذ.",
+      "imageAlt": "مصممة تعمل على مخططات تصميم داخلي",
+      "price": 60,
+      "priceLabel": "من ٦٠ ₪ / م²",
+      "added": "2026-09-29",
+      "included": [
+        "اقتراح توزيع الفراغ والأثاث.",
+        "تسليم مخطط ومقاسات التنفيذ المتفق عليها."
+      ],
+      "excluded": [
+        "شراء المواد أو تنفيذ المخططات ميدانيًا.",
+        "إصدار رخص أو اعتماد المخططات الهندسية."
+      ],
+      "preparation": [
+        "مخطط أولي ومقاسات الفراغ.",
+        "قائمة الاحتياجات وأمثلة لأسلوب التصميم."
+      ],
+      "costFactors": [
+        "مساحة المشروع وعدد الغرف.",
+        "نوع المخططات وعدد جولات التعديل."
+      ],
+      "categoryLabel": "تصميم وميديا",
+      "currency": "ILS",
+      "imagePath": "/images/services/srv-08.webp",
+      "providerIds": [
+        "pro-05"
+      ],
+      "gallery": [
+        "/images/services/srv-08.webp"
+      ],
+      "skill": "تخطيط مساحات تنفيذية",
+      "detailName": "مخططات التصميم الداخلي والتنفيذي",
+      "detailSummary": "إعداد مخططات لتوزيع الأثاث والإنارة والتشطيبات الداخلية، مع مقاسات تساعد الورشة على التنفيذ.",
+      "detailPrice": "من ٦٠ ₪ / م²"
+    }
+  ],
+  "providers": [
+    {
+      "id": "pro-01",
+      "name": "ورشة نجارة الأرز",
+      "city": "نابلس",
+      "specialty": "نجارة",
+      "type": "ورشة",
+      "description": "تفصيل الطاولات والخزائن والمكاتب الخشبية.",
+      "imagePath": "/images/providers/pro-01.webp",
+      "gallery": [
+        "/images/providers/pro-01-work-1.webp",
+        "/images/providers/pro-01-work-2.webp",
+        "/images/providers/pro-01-work-3.webp",
+        "/images/providers/pro-01-work-4.webp"
+      ],
+      "serviceIds": [
+        "srv-01",
+        "srv-02"
+      ],
+      "skills": [
+        "نجارة",
+        "تجهيز حسب المواصفات"
+      ]
+    },
+    {
+      "id": "pro-02",
+      "name": "ورشة الخشب الطبيعي",
+      "city": "رام الله",
+      "specialty": "نجارة",
+      "type": "ورشة",
+      "description": "أثاث خشبي وخزائن مدمجة.",
+      "imagePath": "/images/providers/pro-02.webp",
+      "gallery": [
+        "/images/providers/pro-01-work-2.webp"
+      ],
+      "serviceIds": [
+        "srv-01",
+        "srv-02"
+      ],
+      "skills": [
+        "نجارة",
+        "تجهيز حسب المواصفات"
+      ]
+    },
+    {
+      "id": "pro-03",
+      "name": "حرفي نجارة وترميم",
+      "city": "الخليل",
+      "specialty": "نجارة",
+      "type": "حرفي",
+      "description": "تجديد قطع الأثاث وتفصيل الطاولات.",
+      "imagePath": "/images/providers/pro-03.webp",
+      "gallery": [
+        "/images/providers/pro-01-work-1.webp"
+      ],
+      "serviceIds": [
+        "srv-01",
+        "srv-03"
+      ],
+      "skills": [
+        "نجارة",
+        "تجهيز حسب المواصفات"
+      ]
+    },
+    {
+      "id": "pro-04",
+      "name": "ورشة حدادة معمارية",
+      "city": "الخليل",
+      "specialty": "حدادة",
+      "type": "ورشة",
+      "description": "دربزين وبوابات حسب المقاس.",
+      "imagePath": "/images/providers/pro-04.webp",
+      "gallery": [],
+      "serviceIds": [
+        "srv-07"
+      ],
+      "skills": [
+        "حدادة",
+        "تجهيز حسب المواصفات"
+      ]
+    },
+    {
+      "id": "pro-05",
+      "name": "استوديو التصميم والتصوير",
+      "city": "بيت لحم",
+      "specialty": "تصميم وتصوير",
+      "type": "استوديو",
+      "description": "مخططات داخلية وتصوير المنتجات.",
+      "imagePath": "/images/providers/pro-05.webp",
+      "gallery": [],
+      "serviceIds": [
+        "srv-05",
+        "srv-08"
+      ],
+      "skills": [
+        "تصميم وتصوير",
+        "تجهيز حسب المواصفات"
+      ]
+    },
+    {
+      "id": "pro-06",
+      "name": "ورشة التنجيد والترميم",
+      "city": "القدس",
+      "specialty": "تنجيد",
+      "type": "ورشة",
+      "description": "تنجيد وترميم الأثاث المنزلي.",
+      "imagePath": "/images/providers/pro-06.webp",
+      "gallery": [],
+      "serviceIds": [
+        "srv-03"
+      ],
+      "skills": [
+        "تنجيد",
+        "تجهيز حسب المواصفات"
+      ]
+    }
+  ],
+  "products": [
+    {
+      "id": "prod-01",
+      "name": "طاولة قهوة من خشب السنديان",
+      "category": "furniture",
+      "description": "سطح خشبي طبيعي وقاعدة معدنية.",
+      "unitPrice": 450,
+      "currency": "ILS",
+      "stock": 8,
+      "providerId": "pro-01",
+      "imagePath": "/images/products/prod-01.webp",
+      "gallery": [
+        "/images/products/prod-01.webp",
+        "/images/products/prod-01-detail-1.webp",
+        "/images/products/prod-01-detail-2.webp",
+        "/images/products/prod-01-detail-3.webp"
+      ],
+      "options": [
+        {
+          "id": "finish",
+          "name": "التشطيب",
+          "values": [
+            "مطفي",
+            "زيت طبيعي"
+          ]
+        }
+      ],
+      "relatedProductIds": [
+        "prod-06",
+        "prod-08",
+        "prod-12"
+      ],
+      "dimensions": {
+        "widthCm": 110,
+        "depthCm": 55,
+        "heightCm": 44
+      },
+      "material": "خشب سنديان وحديد"
+    },
+    {
+      "id": "prod-02",
+      "name": "مزهرية أندلسية بألوان الطين والنيلي",
+      "category": "ceramics",
+      "description": "مزهرية فخارية للأسطح الداخلية.",
+      "unitPrice": 90,
+      "currency": "ILS",
+      "stock": 10,
+      "providerId": null,
+      "imagePath": "/images/products/prod-02.webp",
+      "gallery": [
+        "/images/products/prod-02.webp"
+      ],
+      "options": [],
+      "relatedProductIds": []
+    },
+    {
+      "id": "prod-03",
+      "name": "صينية ضيافة نحاسية منقوشة",
+      "category": "accessories",
+      "description": "صينية نحاسية بنقوش هندسية.",
+      "unitPrice": 185,
+      "currency": "ILS",
+      "stock": 6,
+      "providerId": null,
+      "imagePath": "/images/products/prod-03.webp",
+      "gallery": [
+        "/images/products/prod-03.webp"
+      ],
+      "options": [],
+      "relatedProductIds": []
+    },
+    {
+      "id": "prod-04",
+      "name": "مصباح سرير خشبي مكعب",
+      "category": "lighting",
+      "description": "مصباح طاولة بإضاءة دافئة.",
+      "unitPrice": 165,
+      "currency": "ILS",
+      "stock": 5,
+      "providerId": "pro-02",
+      "imagePath": "/images/products/prod-04.webp",
+      "gallery": [
+        "/images/products/prod-04.webp"
+      ],
+      "options": [],
+      "relatedProductIds": []
+    },
+    {
+      "id": "prod-05",
+      "name": "جدارية تطريز تراثي",
+      "category": "textiles",
+      "description": "قطعة تطريز جدارية بألوان ترابية.",
+      "unitPrice": 145,
+      "currency": "ILS",
+      "stock": 7,
+      "providerId": null,
+      "imagePath": "/images/products/prod-05.webp",
+      "gallery": [
+        "/images/products/prod-05.webp"
+      ],
+      "options": [],
+      "relatedProductIds": []
+    },
+    {
+      "id": "prod-06",
+      "name": "كرسي خشبي بمقعد قش منسوج",
+      "category": "furniture",
+      "description": "كرسي صغير بإطار خشبي وقش.",
+      "unitPrice": 280,
+      "currency": "ILS",
+      "stock": 8,
+      "providerId": "pro-03",
+      "imagePath": "/images/products/prod-06.webp",
+      "gallery": [
+        "/images/products/prod-06.webp"
+      ],
+      "options": [],
+      "relatedProductIds": []
+    },
+    {
+      "id": "prod-07",
+      "name": "طقم طبقين تقديم فخاري",
+      "category": "ceramics",
+      "description": "طبقان بسطح رملي للتقديم.",
+      "unitPrice": 95,
+      "currency": "ILS",
+      "stock": 12,
+      "providerId": null,
+      "imagePath": "/images/products/prod-07.webp",
+      "gallery": [
+        "/images/products/prod-07.webp"
+      ],
+      "options": [],
+      "relatedProductIds": []
+    },
+    {
+      "id": "prod-08",
+      "name": "لوح تقديم من خشب الزيتون",
+      "category": "accessories",
+      "description": "لوح دائري لعرض الضيافة.",
+      "unitPrice": 110,
+      "currency": "ILS",
+      "stock": 10,
+      "providerId": "pro-02",
+      "imagePath": "/images/products/prod-08.webp",
+      "gallery": [
+        "/images/products/prod-08.webp"
+      ],
+      "options": [],
+      "relatedProductIds": []
+    },
+    {
+      "id": "prod-09",
+      "name": "ثريا معلّقة بنقش هندسي",
+      "category": "lighting",
+      "description": "ثريا معدنية بتفاصيل مثقبة.",
+      "unitPrice": 325,
+      "currency": "ILS",
+      "stock": 4,
+      "providerId": "pro-04",
+      "imagePath": "/images/products/prod-09.webp",
+      "gallery": [
+        "/images/products/prod-09.webp"
+      ],
+      "options": [],
+      "relatedProductIds": []
+    },
+    {
+      "id": "prod-10",
+      "name": "مشاية ممر كليم صوف",
+      "category": "textiles",
+      "description": "مشاية بألوان دافئة ومقاس ١٨٠ × ٦٠ سم.",
+      "unitPrice": 295,
+      "currency": "ILS",
+      "stock": 5,
+      "providerId": null,
+      "imagePath": "/images/products/prod-10.webp",
+      "gallery": [
+        "/images/products/prod-10.webp"
+      ],
+      "options": [],
+      "relatedProductIds": []
+    },
+    {
+      "id": "prod-11",
+      "name": "منظّم مكتب خشبي",
+      "category": "accessories",
+      "description": "منظّم صغير للأقلام والهاتف.",
+      "unitPrice": 155,
+      "currency": "ILS",
+      "stock": 8,
+      "providerId": "pro-02",
+      "imagePath": "/images/products/prod-11.webp",
+      "gallery": [
+        "/images/products/prod-11.webp"
+      ],
+      "options": [],
+      "relatedProductIds": []
+    },
+    {
+      "id": "prod-12",
+      "name": "وحدة رفوف جدارية",
+      "category": "furniture",
+      "description": "رفوف خشبية بحوامل معدنية.",
+      "unitPrice": 230,
+      "currency": "ILS",
+      "stock": 6,
+      "providerId": "pro-01",
+      "imagePath": "/images/products/prod-12.webp",
+      "gallery": [
+        "/images/products/prod-12.webp"
+      ],
+      "options": [],
+      "relatedProductIds": []
+    }
+  ],
+  "equipment": [
+    {
+      "id": "eq-01",
+      "name": "مثقاب كهربائي",
+      "category": "cutting",
+      "description": "لأعمال الثقوب والتركيب الخفيف.",
+      "city": "نابلس",
+      "unitPrice": 30,
+      "currency": "ILS",
+      "billingUnit": "day",
+      "availableQuantity": 4,
+      "imagePath": null
+    },
+    {
+      "id": "eq-02",
+      "name": "منشار طاولة",
+      "category": "cutting",
+      "description": "لقص ألواح الخشب وتعديل طول القطع.",
+      "city": "رام الله",
+      "unitPrice": 85,
+      "currency": "ILS",
+      "billingUnit": "day",
+      "availableQuantity": 2,
+      "imagePath": "/images/equipment/eq-02.webp"
+    },
+    {
+      "id": "eq-03",
+      "name": "جهاز تسوية ليزري",
+      "category": "measuring",
+      "description": "لتحديد خطوط مستقيمة قبل التركيب.",
+      "city": "الخليل",
+      "unitPrice": 45,
+      "currency": "ILS",
+      "billingUnit": "day",
+      "availableQuantity": 3,
+      "imagePath": "/images/equipment/eq-03.webp"
+    },
+    {
+      "id": "eq-04",
+      "name": "ماكينة دهان",
+      "category": "painting",
+      "description": "لدهان المساحات والأعمال الخشبية.",
+      "city": "القدس",
+      "unitPrice": 90,
+      "currency": "ILS",
+      "billingUnit": "day",
+      "availableQuantity": 2,
+      "imagePath": "/images/equipment/eq-04.webp"
+    },
+    {
+      "id": "eq-05",
+      "name": "طقم تصوير معماري",
+      "category": "photography",
+      "description": "كاميرا وعدسة واسعة لتوثيق المساحات.",
+      "city": "بيت لحم",
+      "unitPrice": 110,
+      "currency": "ILS",
+      "billingUnit": "day",
+      "availableQuantity": 2,
+      "imagePath": "/images/equipment/eq-05.webp"
+    },
+    {
+      "id": "eq-06",
+      "name": "مضخة غسيل ضغط",
+      "category": "cleaning",
+      "description": "لتنظيف الأسطح قبل الترميم.",
+      "city": "جنين",
+      "unitPrice": 55,
+      "currency": "ILS",
+      "billingUnit": "day",
+      "availableQuantity": 3,
+      "imagePath": "/images/equipment/eq-06.webp"
+    },
+    {
+      "id": "eq-07",
+      "name": "ماكينة تفريز خشب",
+      "category": "cutting",
+      "description": "لتشكيل حواف الخشب وفتح المجاري.",
+      "city": "نابلس",
+      "unitPrice": 65,
+      "currency": "ILS",
+      "billingUnit": "day",
+      "availableQuantity": 2,
+      "imagePath": "/images/equipment/eq-07.webp"
+    }
+  ],
+  "inspiration": [
+    {
+      "id": "idea-01",
+      "title": "مكتب منزلي خشبي",
+      "category": "نجارة",
+      "kind": "desk",
+      "description": "سطح بسيط لمكتب عمل يومي.",
+      "imagePath": "/images/inspiration/idea-01.webp"
+    },
+    {
+      "id": "idea-02",
+      "title": "طاولة سفرة مع ريزن",
+      "category": "نجارة",
+      "kind": "table",
+      "description": "طاولة سفرة بخشب طبيعي وتفاصيل ريزن.",
+      "imagePath": "/images/inspiration/idea-02.webp"
+    },
+    {
+      "id": "idea-03",
+      "title": "طاولة وسط خشبية",
+      "category": "نجارة",
+      "kind": "table",
+      "description": "سطح خشب طبيعي مع قاعدة معدنية.",
+      "imagePath": "/images/inspiration/idea-03.webp"
+    },
+    {
+      "id": "idea-04",
+      "title": "طاولة بلوط بأرجل معدنية",
+      "category": "نجارة",
+      "kind": "table",
+      "description": "طاولة من البلوط بأرجل معدنية.",
+      "imagePath": "/images/inspiration/idea-04.webp"
+    }
+  ],
+  "specialistQuestions": [
+    {
+      "id": "task",
+      "title": "شو نوع المهمة؟",
+      "options": [
+        {
+          "value": "carpentry",
+          "label": "صناعة وتفصيل",
+          "specialty": "نجارة"
+        },
+        {
+          "value": "repair",
+          "label": "صيانة وتجديد",
+          "specialty": "تنجيد"
+        },
+        {
+          "value": "metal",
+          "label": "حدادة وتركيب",
+          "specialty": "حدادة"
+        },
+        {
+          "value": "digital",
+          "label": "تصميم أو تصوير",
+          "specialty": "تصميم وتصوير"
+        }
+      ]
+    },
+    {
+      "id": "material",
+      "title": "شو الخامة المناسبة؟",
+      "options": [
+        {
+          "value": "wood",
+          "label": "خشب"
+        },
+        {
+          "value": "metal",
+          "label": "معدن"
+        },
+        {
+          "value": "fabric",
+          "label": "قماش"
+        },
+        {
+          "value": "unsure",
+          "label": "لسّه ما قررت"
+        }
+      ]
+    },
+    {
+      "id": "city",
+      "title": "وين موقع الشغل؟",
+      "options": [
+        {
+          "value": "نابلس",
+          "label": "نابلس"
+        },
+        {
+          "value": "رام الله",
+          "label": "رام الله"
+        },
+        {
+          "value": "الخليل",
+          "label": "الخليل"
+        },
+        {
+          "value": "القدس",
+          "label": "القدس"
+        },
+        {
+          "value": "بيت لحم",
+          "label": "بيت لحم"
+        },
+        {
+          "value": "جنين",
+          "label": "جنين"
+        },
+        {
+          "value": "رام الله والبيرة",
+          "label": "رام الله والبيرة"
+        }
+      ]
+    }
+  ],
+  "customizationOptions": {
+    "piece": {
+      "id": "table",
+      "name": "طاولة خشبية"
+    },
+    "defaults": {
+      "widthCm": 120,
+      "depthCm": 60,
+      "heightCm": 75,
+      "material": "بلوط",
+      "edge": "مستقيمة"
+    },
+    "dimensions": {
+      "widthCm": {
+        "min": 60,
+        "max": 220
+      },
+      "depthCm": {
+        "min": 35,
+        "max": 120
+      },
+      "heightCm": {
+        "min": 45,
+        "max": 90
+      }
+    },
+    "materials": [
+      {
+        "id": "oak",
+        "name": "بلوط",
+        "color": "#C4946B"
+      },
+      {
+        "id": "walnut",
+        "name": "جوز",
+        "color": "#83543C"
+      },
+      {
+        "id": "beech",
+        "name": "زان",
+        "color": "#E1BA8C"
+      }
+    ],
+    "edges": [
+      {
+        "id": "straight",
+        "name": "مستقيمة",
+        "radiusPx": 2
+      },
+      {
+        "id": "rounded",
+        "name": "مدوّرة",
+        "radiusPx": 22
+      }
+    ]
+  },
+  "roomLayouts": [
+    {
+      "id": "wall-plan",
+      "name": "عند الجدار",
+      "roomWidthCm": 420,
+      "roomDepthCm": 360,
+      "items": [
+        {
+          "id": "piece-01",
+          "name": "طاولة",
+          "widthCm": 120,
+          "depthCm": 60,
+          "xCm": 151,
+          "yCm": 22,
+          "rotation": 0
+        },
+        {
+          "id": "piece-02",
+          "name": "كرسي",
+          "widthCm": 65,
+          "depthCm": 50,
+          "xCm": 180,
+          "yCm": 97,
+          "rotation": 0
+        },
+        {
+          "id": "piece-03",
+          "name": "رفوف",
+          "widthCm": 70,
+          "depthCm": 90,
+          "xCm": 21,
+          "yCm": 119,
+          "rotation": 0
+        }
+      ],
+      "openings": [
+        {
+          "id": "door",
+          "type": "door",
+          "name": "المدخل",
+          "side": "bottom",
+          "offsetCm": 42,
+          "widthCm": 65
+        },
+        {
+          "id": "window",
+          "type": "window",
+          "name": "نافذة",
+          "side": "left",
+          "offsetCm": 86,
+          "widthCm": 90
+        }
+      ],
+      "tablePositionsCm": [
+        151
+      ]
+    },
+    {
+      "id": "center-plan",
+      "name": "في المنتصف",
+      "roomWidthCm": 420,
+      "roomDepthCm": 360,
+      "items": [
+        {
+          "id": "piece-01",
+          "name": "طاولة",
+          "widthCm": 120,
+          "depthCm": 60,
+          "xCm": 151,
+          "yCm": 148,
+          "rotation": 0
+        },
+        {
+          "id": "piece-02",
+          "name": "كرسي",
+          "widthCm": 65,
+          "depthCm": 50,
+          "xCm": 180,
+          "yCm": 223,
+          "rotation": 0
+        },
+        {
+          "id": "piece-03",
+          "name": "رفوف",
+          "widthCm": 70,
+          "depthCm": 90,
+          "xCm": 21,
+          "yCm": 119,
+          "rotation": 0
+        }
+      ],
+      "openings": [
+        {
+          "id": "door",
+          "type": "door",
+          "name": "المدخل",
+          "side": "bottom",
+          "offsetCm": 42,
+          "widthCm": 65
+        },
+        {
+          "id": "window",
+          "type": "window",
+          "name": "نافذة",
+          "side": "left",
+          "offsetCm": 86,
+          "widthCm": 90
+        }
+      ],
+      "tablePositionsCm": [
+        110,
+        151,
+        195
+      ]
+    }
+  ],
+  "draft": {
+    "id": "draft-01",
+    "title": "تجهيز مكتب منزلي",
+    "serviceId": "srv-01",
+    "providerId": "pro-01",
+    "city": "نابلس",
+    "budget": 1000,
+    "notes": "ممر ضيق عند المدخل.",
+    "specifications": {
+      "widthCm": 120,
+      "depthCm": 60,
+      "heightCm": 75,
+      "material": "بلوط",
+      "edge": "مستقيمة"
+    },
+    "inspirationId": "idea-01",
+    "deliveryDays": 14
+  },
+  "budget": {
+    "limit": 1000,
+    "items": [
+      {
+        "id": "budget-01",
+        "name": "طاولة قهوة",
+        "quantity": 1,
+        "unitPrice": 450,
+        "optional": false,
+        "enabled": true
+      },
+      {
+        "id": "budget-02",
+        "name": "أجرة مثقاب ليومين",
+        "quantity": 2,
+        "unitPrice": 30,
+        "optional": false,
+        "enabled": true
+      },
+      {
+        "id": "budget-03",
+        "name": "رفوف جدارية",
+        "quantity": 1,
+        "unitPrice": 230,
+        "optional": true,
+        "enabled": false
+      }
+    ]
+  },
+  "plan": {
+    "roomWidthCm": 420,
+    "roomDepthCm": 360,
+    "items": [
+      {
+        "id": "piece-01",
+        "name": "طاولة",
+        "widthCm": 120,
+        "depthCm": 60,
+        "xCm": 151,
+        "yCm": 22,
+        "rotation": 0
+      },
+      {
+        "id": "piece-02",
+        "name": "كرسي",
+        "widthCm": 65,
+        "depthCm": 50,
+        "xCm": 180,
+        "yCm": 97,
+        "rotation": 0
+      },
+      {
+        "id": "piece-03",
+        "name": "رفوف",
+        "widthCm": 70,
+        "depthCm": 90,
+        "xCm": 21,
+        "yCm": 119,
+        "rotation": 0
+      }
+    ],
+    "layoutId": "wall-plan"
+  },
+  "cart": [
+    {
+      "id": "line-01",
+      "type": "product",
+      "sourceId": "prod-01",
+      "name": "طاولة قهوة من السنديان",
+      "quantity": 1,
+      "days": 1,
+      "unitPrice": 450
+    },
+    {
+      "id": "line-02",
+      "type": "equipment",
+      "sourceId": "eq-01",
+      "name": "مثقاب كهربائي",
+      "quantity": 1,
+      "days": 2,
+      "unitPrice": 30
+    },
+    {
+      "id": "line-03",
+      "type": "service",
+      "sourceId": "srv-01",
+      "name": "تفصيل طاولة خشبية",
+      "quantity": 1,
+      "days": 1,
+      "unitPrice": null
+    }
+  ],
+  "favorites": [
+    {
+      "id": "pro-01",
+      "type": "provider",
+      "name": "ورشة نجارة الأرز"
+    },
+    {
+      "id": "prod-01",
+      "type": "product",
+      "name": "طاولة قهوة من خشب السنديان"
+    },
+    {
+      "id": "eq-03",
+      "type": "equipment",
+      "name": "جهاز تسوية ليزري"
+    },
+    {
+      "id": "idea-01",
+      "type": "inspiration",
+      "name": "مكتب منزلي خشبي"
+    }
+  ],
+  "compare": {
+    "providerIds": [
+      "pro-01",
+      "pro-02",
+      "pro-03"
+    ]
+  },
+  "projects": [
+    {
+      "id": "project-01",
+      "title": "تجهيز وتأثيث المكتب",
+      "status": "in-progress",
+      "notes": "تأكيد المقاسات قبل التجهيز.",
+      "budgetLimit": 1000,
+      "items": [
+        {
+          "id": "line-01",
+          "type": "product",
+          "sourceId": "prod-01",
+          "name": "طاولة قهوة من السنديان",
+          "quantity": 1,
+          "days": 1,
+          "unitPrice": 450
+        },
+        {
+          "id": "line-02",
+          "type": "equipment",
+          "sourceId": "eq-01",
+          "name": "مثقاب كهربائي",
+          "quantity": 1,
+          "days": 2,
+          "unitPrice": 30
+        },
+        {
+          "id": "line-03",
+          "type": "service",
+          "sourceId": "srv-01",
+          "name": "تفصيل طاولة خشبية",
+          "quantity": 1,
+          "days": 1,
+          "unitPrice": null
+        }
+      ],
+      "draft": {
+        "id": "draft-01",
+        "title": "تجهيز مكتب منزلي",
+        "serviceId": "srv-01",
+        "providerId": "pro-01",
+        "city": "نابلس",
+        "budget": 1000,
+        "notes": "ممر ضيق عند المدخل.",
+        "specifications": {
+          "widthCm": 120,
+          "depthCm": 60,
+          "heightCm": 75,
+          "material": "بلوط",
+          "edge": "مستقيمة"
+        },
+        "inspirationId": "idea-01",
+        "deliveryDays": 14
+      },
+      "budget": {
+        "limit": 1000,
+        "items": [
+          {
+            "id": "budget-01",
+            "name": "طاولة قهوة",
+            "quantity": 1,
+            "unitPrice": 450,
+            "optional": false,
+            "enabled": true
+          },
+          {
+            "id": "budget-02",
+            "name": "أجرة مثقاب ليومين",
+            "quantity": 2,
+            "unitPrice": 30,
+            "optional": false,
+            "enabled": true
+          },
+          {
+            "id": "budget-03",
+            "name": "رفوف جدارية",
+            "quantity": 1,
+            "unitPrice": 230,
+            "optional": true,
+            "enabled": false
+          }
+        ]
+      },
+      "plan": {
+        "roomWidthCm": 420,
+        "roomDepthCm": 360,
+        "items": [
+          {
+            "id": "piece-01",
+            "name": "طاولة",
+            "widthCm": 120,
+            "depthCm": 60,
+            "xCm": 151,
+            "yCm": 22,
+            "rotation": 0
+          },
+          {
+            "id": "piece-02",
+            "name": "كرسي",
+            "widthCm": 65,
+            "depthCm": 50,
+            "xCm": 180,
+            "yCm": 97,
+            "rotation": 0
+          },
+          {
+            "id": "piece-03",
+            "name": "رفوف",
+            "widthCm": 70,
+            "depthCm": 90,
+            "xCm": 21,
+            "yCm": 119,
+            "rotation": 0
+          }
+        ],
+        "layoutId": "wall-plan"
+      },
+      "tasks": [
+        {
+          "id": "task-01",
+          "title": "تأكيد الأبعاد",
+          "done": true
+        },
+        {
+          "id": "task-02",
+          "title": "اختيار الخامة",
+          "done": false
+        },
+        {
+          "id": "task-03",
+          "title": "مراجعة القطعة بعد التركيب",
+          "done": false
+        }
+      ]
+    },
+    {
+      "id": "project-02",
+      "title": "ترتيب زاوية القراءة",
+      "status": "planned",
+      "notes": "راجع مكان النافذة قبل اختيار الرفوف.",
+      "budgetLimit": 700,
+      "items": [],
+      "tasks": [
+        {
+          "id": "task-01",
+          "title": "قياس الجدار",
+          "done": false
+        }
+      ]
+    }
+  ]
+}
