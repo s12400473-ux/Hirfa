@@ -1,5 +1,6 @@
 import logo from "../hirfa-logo.png";
 import { detailLink, signOut, useHomePage } from "../js/home.js";
+import { useMenu } from "../js/services.js";
 import { ApiStatus } from "./Services.jsx";
 
 function HomeResult({ service }) {
@@ -16,48 +17,11 @@ function HomeResult({ service }) {
   );
 }
 
-function Home() {
+export function SiteLayout({ children }) {
+  const { menu, toggleMenu, handleEscape } = useMenu();
   const accountButtonClass =
     "inline-flex min-h-10 cursor-pointer items-center rounded-lg border border-white/30 " +
     "px-3 text-label-md whitespace-nowrap hover:bg-white/10";
-
-  const {
-    query,
-    updateQuery,
-    searched,
-    home,
-    homeRequest,
-    serviceRequest,
-    handleSearch,
-    selectSuggestion,
-    results,
-    resultText,
-    quickLinks,
-    menu,
-    toggleMenu,
-    handleEscape
-  } = useHomePage();
-
-  const resultCards = [];
-  for (const service of results) {
-    resultCards.push(<HomeResult key={service.id} service={service} />);
-  }
-
-  const suggestions = [];
-  for (const term of home?.suggestedSearches ?? []) {
-    suggestions.push(
-      <button
-        key={term}
-        type="button"
-        data-search-term={term}
-        className="font-label-sm text-label-sm px-space-sm py-0.5 rounded bg-surface-container-high
-          hover:bg-surface-variant transition-colors text-on-surface cursor-pointer"
-        onClick={() => selectSuggestion(term)}
-      >
-        {home.suggestedSearchLabels?.[term] ?? term}
-      </button>
-    );
-  }
 
   return (
     <div
@@ -189,6 +153,71 @@ function Home() {
         </div>
       </header>
 
+      {children}
+
+      <footer className="w-full bg-surface-container-low shadow-[0_-1px_8px_rgba(23,43,77,0.03)] py-space-xl">
+        <div className="max-w-7xl mx-auto flex flex-col items-center justify-between gap-space-md px-4 lg:flex-row lg:px-gutter">
+          <div className="flex items-center gap-space-md">
+            <span className="font-headline-sm text-headline-sm text-primary font-bold">حِرفة</span>
+          </div>
+          <div className="flex items-center gap-space-lg flex-wrap justify-center">
+            <a className="font-label-sm text-label-sm text-on-surface-variant hover:text-on-surface transition-colors" href="services.html">
+              الخدمات
+            </a>
+            <a className="font-label-sm text-label-sm text-on-surface-variant hover:text-on-surface transition-colors" href="professionals.html">
+              الورش والحرفيون
+            </a>
+            <a className="font-label-sm text-label-sm text-on-surface-variant hover:text-on-surface transition-colors" href="budget.html">
+              دليل الأسعار
+            </a>
+            <a className="font-label-sm text-label-sm text-on-surface-variant hover:text-on-surface transition-colors" href="request.html">
+              تقديم طلب
+            </a>
+          </div>
+        </div>
+      </footer>
+    </div>
+  );
+}
+
+function Home() {
+  const {
+    query,
+    updateQuery,
+    searched,
+    home,
+    homeRequest,
+    serviceRequest,
+    handleSearch,
+    selectSuggestion,
+    results,
+    resultText,
+    quickLinks
+  } = useHomePage();
+
+  const resultCards = [];
+  for (const service of results) {
+    resultCards.push(<HomeResult key={service.id} service={service} />);
+  }
+
+  const suggestions = [];
+  for (const term of home?.suggestedSearches ?? []) {
+    suggestions.push(
+      <button
+        key={term}
+        type="button"
+        data-search-term={term}
+        className="font-label-sm text-label-sm px-space-sm py-0.5 rounded bg-surface-container-high
+          hover:bg-surface-variant transition-colors text-on-surface cursor-pointer"
+        onClick={() => selectSuggestion(term)}
+      >
+        {home.suggestedSearchLabels?.[term] ?? term}
+      </button>
+    );
+  }
+
+  return (
+    <SiteLayout>
       <main className="w-full bg-surface min-h-[calc(100vh-140px)] flex-1" id="main">
         <div className="flex flex-col w-full">
           <section className="w-full bg-surface-container-low/60 relative overflow-hidden py-space-xl">
@@ -525,29 +554,7 @@ function Home() {
           </section>
         </div>
       </main>
-
-      <footer className="w-full bg-surface-container-low shadow-[0_-1px_8px_rgba(23,43,77,0.03)] py-space-xl">
-        <div className="max-w-7xl mx-auto flex flex-col items-center justify-between gap-space-md px-4 lg:flex-row lg:px-gutter">
-          <div className="flex items-center gap-space-md">
-            <span className="font-headline-sm text-headline-sm text-primary font-bold">حِرفة</span>
-          </div>
-          <div className="flex items-center gap-space-lg flex-wrap justify-center">
-            <a className="font-label-sm text-label-sm text-on-surface-variant hover:text-on-surface transition-colors" href="services.html">
-              الخدمات
-            </a>
-            <a className="font-label-sm text-label-sm text-on-surface-variant hover:text-on-surface transition-colors" href="professionals.html">
-              الورش والحرفيون
-            </a>
-            <a className="font-label-sm text-label-sm text-on-surface-variant hover:text-on-surface transition-colors" href="budget.html">
-              دليل الأسعار
-            </a>
-            <a className="font-label-sm text-label-sm text-on-surface-variant hover:text-on-surface transition-colors" href="request.html">
-              تقديم طلب
-            </a>
-          </div>
-        </div>
-      </footer>
-    </div>
+    </SiteLayout>
   );
 }
 

@@ -1,5 +1,5 @@
 import { createRoot } from "react-dom/client";
-import Home from "./Home.jsx";
+import Home, { SiteLayout } from "./Home.jsx";
 import Services from "./Services.jsx";
 import ServiceDetails from "./ServiceDetails.jsx";
 import Login from "./Login.jsx";
@@ -32,12 +32,12 @@ const pages = {
   "/products.html": { Page: Products, title: "المنتجات" },
   "/product-details.html": { Page: ProductDetails, title: "تفاصيل المنتج" },
   "/equipment.html": { Page: Equipment, title: "المعدات" },
-  "/inspiration.html": { Page: Inspiration, title: "معرض الإلهام" },
-  "/customize.html": { Page: Customize, title: "صمّم طلبك" },
-  "/space-planner.html": { Page: SpacePlanner, title: "تخطيط المساحة" },
-  "/find-specialist.html": { Page: FindSpecialist, title: "دلّني على المختص" },
-  "/budget.html": { Page: Budget, title: "الميزانية والتقدير" },
-  "/request.html": { Page: Request, title: "تجهيز الطلب" },
+  "/inspiration.html": { Page: Inspiration, title: "معرض الإلهام", withSiteLayout: true },
+  "/customize.html": { Page: Customize, title: "صمّم طلبك", withSiteLayout: true },
+  "/space-planner.html": { Page: SpacePlanner, title: "تخطيط المساحة", withSiteLayout: true },
+  "/find-specialist.html": { Page: FindSpecialist, title: "دلّني على المختص", withSiteLayout: true },
+  "/budget.html": { Page: Budget, title: "الميزانية والتقدير", withSiteLayout: true },
+  "/request.html": { Page: Request, title: "تجهيز الطلب", withSiteLayout: true },
   "/project-cart.html": { Page: ProjectCart, title: "سلة المشروع" },
   "/my-space.html": { Page: MySpace, title: "مساحتي" },
   "/project-details.html": { Page: ProjectDetails, title: "تفاصيل المشروع" },
@@ -61,11 +61,12 @@ function renderApp() {
     return;
   }
 
-  const { Page, title } = page;
+  const { Page, title, withSiteLayout } = page;
   document.title = "حِرفة | " + title;
   const { hash, search } = window.location;
   const serviceId = hash.startsWith("#srv-") ? hash.slice(1) : new URLSearchParams(search).get("id");
-  root.render(<Page serviceId={serviceId} />);
+  const content = <Page serviceId={serviceId} />;
+  root.render(withSiteLayout ? <SiteLayout>{content}</SiteLayout> : content);
 }
 
 window.addEventListener("hashchange", renderApp);

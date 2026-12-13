@@ -5,7 +5,7 @@ export default function Request() {
   const form = useRequest();
 
   return (
-    <main dir="rtl" className="min-h-screen bg-[#E8E5DF] px-4 py-8 text-[#252A31] sm:px-6 lg:px-8">
+    <main id="main" dir="rtl" className="flex-1 bg-[#E8E5DF] px-4 py-8 text-[#252A31] sm:px-6 lg:px-8">
       <div className="mx-auto max-w-7xl">
         {/* مقدمة الصفحة */}
         <header className="mb-8">

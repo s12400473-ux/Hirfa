@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { arabicNumber, detailLink, serviceMatches, useMenu, useMockApi } from "./services.js";
+import { arabicNumber, detailLink, serviceMatches, useMockApi } from "./services.js";
 import { clearSignedInUser } from "./login.js";
 
 export { detailLink };
@@ -44,7 +44,6 @@ export function signOut() {
 }
 
 export function useHomePage() {
-  const { menu, toggleMenu, handleEscape } = useMenu();
   const [query, setQuery] = useState("");
   const [searched, setSearched] = useState(null);
   const serviceRequest = useMockApi("/services");
@@ -87,6 +86,6 @@ export function useHomePage() {
 
   return {
     query, updateQuery, searched, home, homeRequest, serviceRequest, handleSearch, selectSuggestion,
-    results, resultText, quickLinks, menu, toggleMenu, handleEscape
+    results, resultText, quickLinks
   };
 }

@@ -7,7 +7,7 @@ export default function FindSpecialist() {
   const progress = showResult ? 100 : ((step + 1) / totalSteps) * 100;
 
   return (
-    <main dir="rtl" className="min-h-screen bg-[#E8E5DF] px-4 py-8 text-[#252A31] sm:px-6 lg:px-8">
+    <main id="main" dir="rtl" className="flex-1 bg-[#E8E5DF] px-4 py-8 text-[#252A31] sm:px-6 lg:px-8">
       <div className="mx-auto max-w-7xl">
         {/* عنوان الصفحة وشريط تقدم الأسئلة */}
         <header className="mb-8 flex flex-col gap-4 md:flex-row md:items-end md:justify-between">
