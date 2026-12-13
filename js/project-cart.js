@@ -107,8 +107,8 @@ export function useProjectCart() {
     const path = "/cart/" + encodeURIComponent(item.id);
     const next = Math.min(999, Math.max(1, (item[field] ?? 1) + amount));
     return action.run(async () => {
-      const updated = await request(path, "PATCH", { [field]: next });
-      cart.setData(lines => lines.map(line => line.id === item.id ? updated : line));
+      await request(path, "PATCH", { [field]: next });
+      cart.retry();
       return field === "days" ? "تم تحديث مدة الاستئجار." : "تم تحديث الكمية.";
     });
   }
@@ -116,7 +116,7 @@ export function useProjectCart() {
   function removeLine(item) {
     return action.run(async () => {
       await request("/cart/" + encodeURIComponent(item.id), "DELETE");
-      cart.setData(lines => lines.filter(line => line.id !== item.id));
+      cart.retry();
       return "تم حذف البند من السلة.";
     });
   }
@@ -129,16 +129,14 @@ export function useProjectCart() {
           const item = items[0];
           const id = "example-cart-" + group.type;
           if (!item || entries.some(line => line.id === id || (line.type === group.type && line.sourceId === item.id))) continue;
-          const line = await request("/cart", "POST", {
+          await request("/cart", "POST", {
             id, type: group.type, sourceId: item.id, name: item.name,
             quantity: 1, days: group.type === "equipment" ? 2 : 1,
             unitPrice: group.type === "service" ? null : item.unitPrice
           });
-          cart.setData(lines => [...lines, line]);
         }
-      } catch (error) {
+      } finally {
         cart.retry();
-        throw error;
       }
       return "انضافت العناصر للسلة.";
     });

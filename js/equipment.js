@@ -3,7 +3,6 @@ import { apiBase as API_BASE, apiImage as assetUrl } from './services.js';
 // Cordless Drill by HomeSpot HQ, CC BY 2.0.
 // https://commons.wikimedia.org/wiki/File:Cordless_Drill_(8559707469).jpg
 // https://creativecommons.org/licenses/by/2.0/
-import drillImage from '../eq-01.jpg';
 
 // تحميل المعدات وحفظ تقدير الاستئجار في السلة.
 
@@ -63,7 +62,6 @@ export async function loadEquipment(_, signal) {
   const items = equipment.map(item => ({
     ...item,
     image: assetUrl(item.imagePath)
-      || (item.id === 'eq-01' ? drillImage : undefined)
   }));
   return { items, categories: categoriesByValue(categories) };
 }

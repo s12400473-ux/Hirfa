@@ -904,7 +904,7 @@
       "currency": "ILS",
       "billingUnit": "day",
       "availableQuantity": 4,
-      "imagePath": null
+      "imagePath": "/images/equipment/eq-01.jpg"
     },
     {
       "id": "eq-02",
