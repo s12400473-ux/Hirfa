@@ -12,7 +12,6 @@ export default function FindSpecialist() {
         {/* عنوان الصفحة وشريط تقدم الأسئلة */}
         <header className="mb-8 flex flex-col gap-4 md:flex-row md:items-end md:justify-between">
           <div>
-            <p className="mb-2 text-sm font-semibold text-[#C65B32]">العضو 5 · تحديد الاحتياج</p>
             <h1 className="text-3xl font-bold text-[#172B4D] md:text-4xl">دلّني على المختص</h1>
             <p className="mt-2 max-w-2xl text-sm leading-7 text-slate-600">أجب عن ثلاثة أسئلة قصيرة للحصول على تخصص استرشادي يناسب طبيعة عملك.</p>
           </div>

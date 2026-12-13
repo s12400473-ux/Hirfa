@@ -9,7 +9,6 @@ export default function Request() {
       <div className="mx-auto max-w-7xl">
         {/* مقدمة الصفحة */}
         <header className="mb-8">
-          <p className="mb-2 text-sm font-semibold text-[#C65B32]">العضو 5 · تحديد الاحتياج</p>
           <h1 className="text-3xl font-bold text-[#172B4D] md:text-4xl">جهّز طلب الخدمة</h1>
           <p className="mt-2 max-w-3xl text-sm leading-7 text-slate-600">أدخل احتياجك والموقع والموعد والميزانية والمواصفات. يمكنك حفظ مسودة والعودة لإكمالها لاحقاً.</p>
         </header>
@@ -94,7 +93,7 @@ export default function Request() {
               <h2 className="mb-2 text-xl font-bold text-[#172B4D]">4. الصور والملاحظات</h2>
               <label htmlFor="request-images" className="mb-2 block text-sm font-semibold text-[#172B4D]">صور مرجعية (اختياري)</label>
               <input id="request-images" type="file" accept="image/png,image/jpeg" multiple onChange={form.selectImages} className="block w-full rounded-xl border border-[#E4D3C3] bg-white p-3 text-sm file:ml-3 file:rounded-lg file:border-0 file:bg-[#E4D3C3] file:px-3 file:py-2 file:font-semibold file:text-[#172B4D]" />
-              <p className="mt-2 text-xs text-slate-500">صور PNG أو JPG، بحد أقصى 10MB للصورة. المعاينة مؤقتة ولا تُحفظ في LocalStorage.</p>
+              <p className="mt-2 text-xs text-slate-500">صور PNG أو JPG، بحد أقصى 10 ميغابايت للصورة.</p>
               {form.previews.length > 0 && <div className="mt-4 flex flex-wrap gap-3">{form.previews.map((url, index) => <img key={url} src={url} alt={`صورة مرجعية ${index + 1}`} className="h-24 w-24 rounded-xl border border-[#E4D3C3] object-cover" />)}</div>}
               <label htmlFor="request-notes" className="mb-2 mt-5 block text-sm font-semibold text-[#172B4D]">ملاحظات إضافية</label>
               <textarea id="request-notes" rows="4" maxLength={500} value={form.notes} onChange={(event) => form.setNotes(event.target.value)} className="w-full resize-y rounded-xl border border-[#E4D3C3] bg-white px-4 py-3 text-sm leading-6 outline-none focus:ring-2 focus:ring-[#C65B32]" placeholder="أضف أي تفاصيل تساعد المختص على فهم طلبك..." />
@@ -108,7 +107,7 @@ export default function Request() {
             {form.message && <p role="status" className="rounded-xl bg-[#E4D3C3] p-3 text-sm font-semibold text-[#172B4D]">{form.message}</p>}
           </form>
 
-          {/* ملخص الطلب والإجراءات المحلية */}
+          {/* ملخص الطلب */}
           <aside className="space-y-5">
             <section className="rounded-3xl bg-[#172B4D] p-6 text-white shadow-sm">
               <p className="text-sm font-semibold text-[#E4D3C3]">ملخص الطلب</p>
@@ -121,11 +120,6 @@ export default function Request() {
                 <div className="flex justify-between gap-3"><dt className="text-white/65">الأبعاد</dt><dd className="font-semibold" dir="ltr">{form.widthCm || "—"} × {form.depthCm || "—"} cm</dd></div>
                 <div className="flex justify-between gap-3"><dt className="text-white/65">الخامة</dt><dd className="font-semibold">{form.material || "لم تُحدد بعد"}</dd></div>
               </dl>
-              <p className="mt-6 rounded-xl bg-white/10 p-3 text-xs leading-6 text-white/80">هذه مسودة تجريبية محفوظة محلياً. لا يتم إرسال طلب أو حجز أو دفع فعلي.</p>
-            </section>
-            <section className="rounded-3xl bg-[#E4D3C3] p-5">
-              <h3 className="font-bold text-[#172B4D]">ماذا يحدث بعد المراجعة؟</h3>
-              <p className="mt-2 text-sm leading-7 text-slate-700">تراجع المعلومات وتتأكد من المقاسات والخامات. يمكنك بعدها حفظ المسودة للرجوع إليها عند دمج صفحات المشروع.</p>
             </section>
           </aside>
         </div>

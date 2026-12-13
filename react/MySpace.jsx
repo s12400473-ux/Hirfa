@@ -100,7 +100,11 @@ export default function MySpace() {
       {page.currentRequest.data && page.visibleItems.length === 0 && (
         <section className="rounded-xl bg-surface-container p-8 text-center">
           <h2 className="mb-3 text-headline-sm text-primary">{page.list.length ? "ما في نتائج مطابقة" : "القسم فارغ"}</h2>
-          {page.list.length === 0 && <button type="button" className={primaryButton} disabled={page.action.pending} onClick={page.loadExample}>تحميل مثال</button>}
+          {page.list.length === 0 && (
+            <button type="button" className={primaryButton} disabled={page.action.pending} onClick={page.loadExample}>
+              {page.tab === "projects" ? "ابدأ من قالب مشروع" : "احفظ أحد المقترحات"}
+            </button>
+          )}
         </section>
       )}
       <div className={page.tab === "projects" ? "space-y-4" : "grid grid-cols-3 gap-4"}>

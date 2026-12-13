@@ -20,10 +20,10 @@ import MySpace from "./MySpace.jsx";
 import ProjectDetails from "./ProjectDetails.jsx";
 import { getSignedInUser } from "../js/login.js";
 
-const home = { Page: Home, title: "الرئيسية" };
+const login = { Page: Login, title: "تسجيل الدخول" };
 const pages = {
-  "/": home,
-  "/index.html": home,
+  "/": login,
+  "/index.html": { Page: Home, title: "الرئيسية" },
   "/services.html": { Page: Services, title: "استكشف الخدمات" },
   "/service-details.html": { Page: ServiceDetails, title: "تفاصيل الخدمة" },
   "/professionals.html": { Page: Professionals, title: "المهنيون والورش" },
@@ -41,7 +41,7 @@ const pages = {
   "/project-cart.html": { Page: ProjectCart, title: "سلة المشروع" },
   "/my-space.html": { Page: MySpace, title: "مساحتي" },
   "/project-details.html": { Page: ProjectDetails, title: "تفاصيل المشروع" },
-  "/login.html": { Page: Login, title: "تسجيل الدخول" }
+  "/login.html": login
 };
 
 const root = createRoot(document.getElementById("root"));

@@ -12,7 +12,7 @@ async function signIn(username, password) {
       body: JSON.stringify({ username: username.trim(), password })
     });
   } catch {
-    throw new Error("تعذّر الاتصال. تأكّد إن الـAPI شغّال وجرّب مرة ثانية.");
+    throw new Error("ما قدرنا نسجّل دخولك. جرّب مرة ثانية.");
   }
 
   if (response.status === 401) {
@@ -34,7 +34,7 @@ async function signIn(username, password) {
     const { id, name, username } = result.user;
     sessionStorage.setItem(sessionKey, JSON.stringify({ id, name, username }));
   } catch {
-    throw new Error("تعذّر حفظ تسجيل الدخول في المتصفح.");
+    throw new Error("ما قدرنا نسجّل دخولك. جرّب مرة ثانية.");
   }
 }
 

@@ -150,7 +150,7 @@ export async function addToCart(type, item, quantity, days, unitPrice, options) 
     }
     return { text: 'أُضيف إلى سلة المشروع.' };
   } catch {
-    return { text: 'تعذّر الحفظ في السلة. تأكد إن الـAPI شغّال وجرّب مرة ثانية.', error: true };
+    return { text: 'ما قدرنا نضيف المنتج للسلة. جرّب مرة ثانية.', error: true };
   }
 }
 

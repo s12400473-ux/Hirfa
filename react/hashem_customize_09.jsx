@@ -27,6 +27,7 @@ function HashemCustomize09({ selectedIdea: propIdea }) {
 
   useEffect(() => {
     async function loadCustomizeData() {
+      const loadError = "خيارات التصميم مش متاحة هلا.";
       try {
         setIsLoading(true);
         setErrorMessage("");
@@ -39,7 +40,7 @@ function HashemCustomize09({ selectedIdea: propIdea }) {
           ]);
 
         if (!optionsResponse.ok || !draftResponse.ok) {
-          throw new Error("تعذّر تحميل خيارات التصميم من الخادم.");
+          throw new Error(loadError);
         }
 
         const optionsData = await optionsResponse.json();
@@ -81,8 +82,8 @@ function HashemCustomize09({ selectedIdea: propIdea }) {
             setSelectedIdea(foundIdea);
           }
         }
-      } catch (error) {
-        setErrorMessage(error.message || "حدث خطأ أثناء الاتصال بالخادم.");
+      } catch {
+        setErrorMessage(loadError);
       } finally {
         setIsLoading(false);
       }
@@ -125,11 +126,10 @@ function HashemCustomize09({ selectedIdea: propIdea }) {
         body: JSON.stringify({ specifications: nextSpecs }),
       });
 
-      if (response.ok) {
-        setSaveMessage("تم تحديث المعاينة وحفظ المواصفات.");
-      }
-    } catch (error) {
-      setSaveMessage("تم تحديث المعاينة محلياً.");
+      if (!response.ok) throw new Error();
+      setSaveMessage("انحفظت المواصفات.");
+    } catch {
+      setSaveMessage("تحدّثت المعاينة. ما قدرنا نحفظ المواصفات.");
     }
   }
 

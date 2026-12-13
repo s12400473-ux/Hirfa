@@ -11,6 +11,7 @@ function HashemInspiration08() {
 
   useEffect(() => {
     async function loadInspirationData() {
+      const loadError = "أفكار الإلهام مش متاحة هلا.";
       try {
         setIsLoading(true);
         setErrorMessage("");
@@ -21,7 +22,7 @@ function HashemInspiration08() {
         ]);
 
         if (!ideasResponse.ok || !categoriesResponse.ok) {
-          throw new Error("تعذّر تحميل أفكار الإلهام من الخادم.");
+          throw new Error(loadError);
         }
 
         const ideasData = await ideasResponse.json();
@@ -32,8 +33,8 @@ function HashemInspiration08() {
           { id: "all", value: "all", name: "الكل" },
           ...categoriesData,
         ]);
-      } catch (error) {
-        setErrorMessage(error.message || "حدث خطأ أثناء الاتصال بالخادم.");
+      } catch {
+        setErrorMessage(loadError);
       } finally {
         setIsLoading(false);
       }

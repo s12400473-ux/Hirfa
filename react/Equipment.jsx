@@ -232,7 +232,7 @@ function ApiStatus({ loading, error, retry, label = 'البيانات' }) {
   if (!error) return null;
   return (
     <div className="rounded-xl border border-[#d8d3c9] bg-[#f1ede7] shadow-sm p-4" role="alert">
-      <p>تعذّر تحميل {label}. تأكد إن سيرفر الـAPI شغّال.</p>
+      <p>ما قدرنا نحمّل {label}.</p>
       <button className="inline-flex cursor-pointer items-center justify-center rounded-lg bg-[#e4d3c3] px-3 py-2 text-center text-sm font-semibold text-[#172b4d] hover:bg-[#ded1c4] aria-pressed:bg-[#172b4d] aria-pressed:text-white mt-2" type="button" onClick={retry}>حاول مرة ثانية</button>
     </div>
   );

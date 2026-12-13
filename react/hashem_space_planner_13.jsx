@@ -10,6 +10,7 @@ function HashemSpacePlanner13() {
 
   useEffect(() => {
     async function loadPlannerData() {
+      const loadError = "مخططات الغرفة مش متاحة هلا.";
       try {
         setIsLoading(true);
         setErrorMessage("");
@@ -20,7 +21,7 @@ function HashemSpacePlanner13() {
         ]);
 
         if (!layoutsResponse.ok || !planResponse.ok) {
-          throw new Error("تعذّر تحميل مخططات الغرفة من الخادم.");
+          throw new Error(loadError);
         }
 
         const layoutsData = await layoutsResponse.json();
@@ -46,8 +47,8 @@ function HashemSpacePlanner13() {
             setDeskIndex(matchedIndex);
           }
         }
-      } catch (error) {
-        setErrorMessage(error.message || "حدث خطأ أثناء الاتصال بالخادم.");
+      } catch {
+        setErrorMessage(loadError);
       } finally {
         setIsLoading(false);
       }

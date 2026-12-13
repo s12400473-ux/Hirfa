@@ -109,7 +109,7 @@ export function useRequest() {
       specifications,
     };
     const success = mergeDraft(changes);
-    setMessage(success ? "حُفظت المسودة محلياً على هذا الجهاز. لم يتم إرسال الطلب." : "تعذر حفظ المسودة في هذا المتصفح.");
+    setMessage(success ? "انحفظت المسودة." : "ما قدرنا نحفظ المسودة. جرّب مرة ثانية.");
     return success;
   }
 

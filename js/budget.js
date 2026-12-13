@@ -107,7 +107,7 @@ export function useBudget() {
     }
     const latest = readBudget();
     const success = writeBudget({ ...latest, limit: numericLimit, items });
-    setMessage(success ? "حُفظت الميزانية محلياً على هذا الجهاز." : "تعذر حفظ الميزانية في هذا المتصفح.");
+    setMessage(success ? "انحفظت الميزانية." : "ما قدرنا نحفظ الميزانية. جرّب مرة ثانية.");
   }
 
   return {

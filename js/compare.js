@@ -15,7 +15,7 @@ export function useCompare() {
       if (list.length < 2) throw new Error("بدك مختصّين على الأقل للمقارنة.");
       const providerIds = list.slice(0, 3).map(provider => provider.id);
       actions.compare.update(await apiRequest("/compare", "PATCH", { providerIds }));
-      return "تم تحميل مثال المقارنة.";
+      return "انضاف المختصون للمقارنة.";
     });
   }
 

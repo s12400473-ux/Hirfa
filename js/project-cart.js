@@ -21,7 +21,7 @@ export async function request(path, method = "GET", data) {
       })
     });
   } catch {
-    throw new Error("تعذّر الاتصال. تأكّد إن الـAPI شغّال.");
+    throw new Error("ما زبطت العملية. جرّب مرة ثانية.");
   }
   if (!response.ok) throw new Error("تعذّر تنفيذ العملية. جرّب مرة ثانية.");
   return response.status === 204 ? null : response.json();
@@ -140,7 +140,7 @@ export function useProjectCart() {
         cart.retry();
         throw error;
       }
-      return "تم تحميل مثال السلة.";
+      return "انضافت العناصر للسلة.";
     });
   }
 

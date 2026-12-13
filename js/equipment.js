@@ -85,7 +85,7 @@ export async function addRental(item, quantity, days) {
     });
     return { text: 'أُضيف إلى سلة المشروع.' };
   } catch {
-    return { text: 'تعذّر الحفظ في السلة. تأكد إن الـAPI شغّال وجرّب مرة ثانية.', error: true };
+    return { text: 'ما قدرنا نضيف المعدّة للسلة. جرّب مرة ثانية.', error: true };
   }
 }
 

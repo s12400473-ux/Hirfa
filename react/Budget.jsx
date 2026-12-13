@@ -10,7 +10,6 @@ export default function Budget() {
       <div className="mx-auto max-w-7xl">
         {/* عنوان الأداة */}
         <header className="mb-8">
-          <p className="mb-2 text-sm font-semibold text-[#C65B32]">العضو 5 · تحديد الاحتياج</p>
           <h1 className="text-3xl font-bold text-[#172B4D] md:text-4xl">خطّط لميزانيتك</h1>
           <p className="mt-2 max-w-2xl text-sm leading-7 text-slate-600">أدخل سقف ميزانيتك وأضف تكاليف المشروع، ثم تابع المجموع والمتبقي قبل حفظ الخطة.</p>
         </header>
@@ -120,7 +119,6 @@ export default function Budget() {
             </form>
             <div className="rounded-3xl bg-[#E4D3C3] p-5">
               <h3 className="font-bold text-[#172B4D]">حفظ الميزانية</h3>
-              <p className="mt-2 text-sm leading-6 text-slate-700">يتم حفظ سقف الميزانية والبنود محلياً على هذا الجهاز فقط.</p>
               <button type="button" onClick={budget.saveBudget} className="mt-4 w-full rounded-xl bg-[#C65B32] px-5 py-3 font-bold text-white hover:bg-[#a94827]">احفظ الميزانية</button>
               {budget.message && <p role="status" className="mt-3 text-sm font-semibold text-[#172B4D]">{budget.message}</p>}
             </div>

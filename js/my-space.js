@@ -89,11 +89,11 @@ export function useMySpace() {
         const type = tab === "inspiration" ? "inspiration" : "provider";
         const examples = await request(type === "inspiration" ? "/inspiration" : "/providers");
         const item = examples.find(candidate => !(favorites.data ?? []).some(saved => saved.id === candidate.id));
-        if (!item) throw new Error("ما في مثال إضافي متاح.");
+        if (!item) throw new Error("ما في مقترحات إضافية.");
         const favorite = await request("/favorites", "POST", { id: item.id, type, name: item.name ?? item.title });
         favorites.setData(data => [...data, favorite]);
       }
-      return "تم تحميل المثال.";
+      return tab === "projects" ? "انحفظ المشروع." : "انحفظ المقترح.";
     });
   }
 

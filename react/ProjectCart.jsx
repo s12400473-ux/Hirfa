@@ -277,7 +277,7 @@ export default function ProjectCart() {
       {page.cart.data && !page.entries.length && (
         <section className="rounded-xl bg-surface-container p-8 text-center">
           <h2 className="mb-3 text-headline-sm text-primary">السلة فارغة</h2>
-          <button type="button" className={primaryButton} onClick={page.loadExample} disabled={page.action.pending}>تحميل مثال للسلة</button>
+          <button type="button" className={primaryButton} onClick={page.loadExample} disabled={page.action.pending}>أضف عناصر مقترحة</button>
         </section>
       )}
       {page.entries.length > 0 && (

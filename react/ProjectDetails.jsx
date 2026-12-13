@@ -101,7 +101,7 @@ export default function ProjectDetails() {
       {page.resource.data && !page.project && (
         <section className={card + " text-center"}>
           <h2 className="mb-3 text-headline-sm text-primary">ما في مشاريع محفوظة</h2>
-          <button className={primaryButton} type="button" disabled={page.action.pending} onClick={page.loadExample}>تحميل مثال لمشروع</button>
+          <button className={primaryButton} type="button" disabled={page.action.pending} onClick={page.loadExample}>ابدأ من قالب مشروع</button>
         </section>
       )}
       {page.project && (

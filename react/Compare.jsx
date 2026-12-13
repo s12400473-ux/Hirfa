@@ -78,8 +78,8 @@ export default function Compare() {
       {ready && count === 0 && (
         <section className="rounded-xl bg-surface-container p-5">
           <h2 className="mb-2 text-headline-sm text-primary">قائمة المقارنة فارغة</h2>
-          <p className="mb-3 text-body-sm">اختار مختصين من الدليل أو حمّل مثال.</p>
-          <button type="button" className={mainButton} disabled={view.actions.action.pending} onClick={view.loadExample}>تحميل مثال للمقارنة</button>
+          <p className="mb-3 text-body-sm">اختار مختصين من الدليل أو ابدأ بالمقترحين.</p>
+          <button type="button" className={mainButton} disabled={view.actions.action.pending} onClick={view.loadExample}>قارن مختصين مقترحين</button>
         </section>
       )}
       {ready && count === 1 && <p className="mb-3 rounded-lg bg-secondary-fixed p-3 text-on-secondary-fixed-variant">أضف مختص ثاني عشان تقارن بينهم.</p>}

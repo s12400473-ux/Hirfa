@@ -26,7 +26,7 @@ export function useMockApi(path) {
           throw new Error("العنصر المطلوب غير موجود.");
         }
         if (!response.ok) {
-          throw new Error("تعذّر تحميل البيانات. تأكّد إن الـAPI شغّال.");
+          throw new Error("ما قدرنا نحمّل البيانات.");
         }
         const data = await response.json();
         if (active) {
@@ -35,7 +35,7 @@ export function useMockApi(path) {
       } catch (error) {
         if (active) {
           const message = error instanceof TypeError
-            ? "تعذّر الاتصال بالـAPI. تأكّد إنه شغّال."
+            ? "ما قدرنا نحمّل البيانات."
             : error.message;
           setRequest({ path, attempt, error: message });
         }
