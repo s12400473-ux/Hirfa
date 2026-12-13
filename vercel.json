@@ -1,6 +1,8 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "rewrites": [
+    { "source": "/api/images/:path*", "destination": "/images/:path*" },
+    { "source": "/api/:path*", "destination": "/api/server?hirfaPath=:path*" },
     { "source": "/:page([a-z-]+\\.html)", "destination": "/index.html" }
   ]
 }
