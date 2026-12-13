@@ -1,4 +1,4 @@
-import { useFindSpecialist } from "./find-specialist.js";
+import { useFindSpecialist } from "../js/find-specialist.js";
 
 // صفحة دلّني على المختص: الواجهة مكتوبة بـ JSX وتنسيق Tailwind مباشرة.
 export default function FindSpecialist() {

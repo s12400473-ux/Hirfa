@@ -1,8 +1,7 @@
 import { useState, useEffect } from "react";
+import { apiBase as API_BASE } from "../js/services.js";
 
-const API_BASE = "http://127.0.0.1:3000";
-
-function HashemInspiration08({ onSelectIdea }) {
+function HashemInspiration08() {
   const [ideas, setIdeas] = useState([]);
   const [categories, setCategories] = useState([]);
   const [searchQuery, setSearchQuery] = useState("");
@@ -54,9 +53,7 @@ function HashemInspiration08({ onSelectIdea }) {
       // يمكن المتابعة حتى لو تعذر حفظ المسودة مؤقتاً
     }
 
-    if (onSelectIdea) {
-      onSelectIdea(idea);
-    }
+    window.location.assign("customize.html");
   }
 
   const trimmedQuery = searchQuery.trim();

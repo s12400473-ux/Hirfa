@@ -1,9 +1,9 @@
-import logo from "./assets/hirfa-logo.png";
+import logo from "../hirfa-logo.png";
 import { ApiStatus } from "./Services.jsx";
 import {
   arabicNumber, detailLink, apiImage, useEstimate,
   useServiceDetailsPage
-} from "./service-details.js";
+} from "../js/service-details.js";
 
 const guideTitles = [
   { title: "شو بتشمل الخدمة؟", icon: "checklist_rtl", subtitle: "بنود التنفيذ حسب مواصفات الطلب" },

@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from 'react';
-import { addRental, filterCatalog, initialFilters, loadEquipment, money, useApi, validCount } from './equipment.js';
-import logo from './images/hirfa-logo.png';
+import { addRental, filterCatalog, initialFilters, loadEquipment, money, useApi, validCount } from '../js/equipment.js';
+import logo from '../hirfa-logo.png';
 
 function EquipmentCard({ item, category, onDetails }) {
   return (

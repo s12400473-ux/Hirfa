@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react';
-import { addToCart, detailsUrl, isFavorite, loadProduct, money, useApi, useFavorites, validCount } from './product-details.js';
-import logo from './images/hirfa-logo.png';
+import { addToCart, detailsUrl, isFavorite, loadProduct, money, useApi, useFavorites, validCount } from '../js/product-details.js';
+import logo from '../hirfa-logo.png';
 
 function Product({ item, related }) {
   const [imageIndex, setImageIndex] = useState(0);

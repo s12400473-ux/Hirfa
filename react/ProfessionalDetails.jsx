@@ -1,5 +1,5 @@
 import { ActionNotice, HalaLayout, Icon, ProviderActions, ResourceStatus, lightButton, mainButton } from "./Professionals.jsx";
-import { apiImage, useProfessionalDetails } from "./professional-details.js";
+import { apiImage, useProfessionalDetails } from "../js/professional-details.js";
 
 export default function ProfessionalDetails() {
   const view = useProfessionalDetails();

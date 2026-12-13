@@ -1,5 +1,5 @@
-import logo from "./assets/hirfa-logo.png";
-import { detailLink, signOut, useHomePage } from "./home.js";
+import logo from "../hirfa-logo.png";
+import { detailLink, signOut, useHomePage } from "../js/home.js";
 import { ApiStatus } from "./Services.jsx";
 
 function HomeResult({ service }) {
@@ -148,6 +148,9 @@ function Home() {
                   </a>
                   <a className="block rounded px-3 py-2 text-label-md hover:bg-current/5" href="space-planner.html">
                     تخطيط المساحة
+                  </a>
+                  <a className="block rounded px-3 py-2 text-label-md hover:bg-current/5" href="find-specialist.html">
+                    دلّني على المختص
                   </a>
                   <a className="block rounded px-3 py-2 text-label-md hover:bg-current/5" href="budget.html">
                     الميزانية والتقدير

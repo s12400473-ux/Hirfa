@@ -10,7 +10,8 @@ const router = jsonServer.router(path.join(__dirname, "db.json"), {
 const accounts = JSON.parse(
   readFileSync(path.join(__dirname, "demo-accounts.json"), "utf8")
 );
-const port = Number(process.env.HIRFA_API_PORT || 3000);
+const port = Number(process.env.PORT || process.env.HIRFA_API_PORT || 3000);
+const host = process.env.PORT ? "0.0.0.0" : "127.0.0.1";
 
 server.use(jsonServer.defaults({ static: path.join(__dirname, "public") }));
 server.use(jsonServer.bodyParser);
@@ -36,6 +37,6 @@ server.post("/login", (request, response) => {
 
 server.use(router);
 
-server.listen(port, "127.0.0.1", () => {
-  console.log(`حِرفة API · http://127.0.0.1:${port}`);
+server.listen(port, host, () => {
+  console.log(`حِرفة API · http://${host}:${port}`);
 });

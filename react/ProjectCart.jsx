@@ -1,6 +1,6 @@
-import logo from "./assets/hirfa-logo.png";
+import logo from "../hirfa-logo.png";
 import { ApiStatus } from "./Services.jsx";
-import { apiImage, groups, lineTotal, money, signOut, useMenu, useProjectCart } from "./project-cart.js";
+import { apiImage, groups, lineTotal, money, signOut, useMenu, useProjectCart } from "../js/project-cart.js";
 
 export const primaryButton = "inline-flex cursor-pointer items-center justify-center gap-2 rounded-lg bg-secondary px-4 py-2.5 " +
   "font-semibold text-white hover:bg-on-secondary-container disabled:cursor-not-allowed disabled:opacity-50";

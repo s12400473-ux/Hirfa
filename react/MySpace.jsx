@@ -1,6 +1,6 @@
 import { ApiStatus } from "./Services.jsx";
 import { ActionMessage, Icon, PageIntro, ProjectLayout, ProjectProgress, primaryButton, quietButton } from "./ProjectCart.jsx";
-import { apiImage, favoriteLink, favoriteTypes, money, projectLink, projectProgress, summarize, useMySpace } from "./my-space.js";
+import { apiImage, favoriteLink, favoriteTypes, money, projectLink, projectProgress, summarize, useMySpace } from "../js/my-space.js";
 
 const tabs = [
   { id: "projects", label: "مشاريعي", icon: "folder_shared" },

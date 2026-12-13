@@ -1,4 +1,4 @@
-import { useBudget } from "./budget.js";
+import { useBudget } from "../js/budget.js";
 
 // صفحة الميزانية: كل تنسيقات Tailwind موجودة هنا داخل JSX.
 export default function Budget() {

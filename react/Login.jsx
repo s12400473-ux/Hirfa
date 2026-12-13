@@ -1,5 +1,5 @@
-import logo from "./assets/hirfa-logo.png";
-import { useLoginPage } from "./login.js";
+import logo from "../hirfa-logo.png";
+import { useLoginPage } from "../js/login.js";
 
 function Login() {
   const { username, password, error, invalidField, pending, handleChange, handleSubmit } = useLoginPage();

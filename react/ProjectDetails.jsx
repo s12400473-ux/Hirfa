@@ -1,6 +1,6 @@
 import { ApiStatus } from "./Services.jsx";
 import { ActionMessage, Icon, PageIntro, ProjectLayout, ProjectProgress, primaryButton, quietButton } from "./ProjectCart.jsx";
-import { groups, lineTotal, money, useProjectDetails } from "./project-details.js";
+import { groups, lineTotal, money, useProjectDetails } from "../js/project-details.js";
 
 const card = "rounded-xl bg-surface-container p-5 print:border print:bg-white";
 const fieldClass = "w-full rounded-lg border border-outline-variant bg-surface-container-lowest px-3 py-2 text-body-md";

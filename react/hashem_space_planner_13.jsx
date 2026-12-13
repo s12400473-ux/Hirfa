@@ -1,6 +1,5 @@
 import { useState, useEffect } from "react";
-
-const API_BASE = "http://127.0.0.1:3000";
+import { apiBase as API_BASE } from "../js/services.js";
 
 function HashemSpacePlanner13() {
   const [layouts, setLayouts] = useState([]);

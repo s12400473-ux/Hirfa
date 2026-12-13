@@ -1,8 +1,7 @@
 import { useState, useEffect } from "react";
+import { apiBase as API_BASE } from "../js/services.js";
 
-const API_BASE = "http://127.0.0.1:3000";
-
-function HashemCustomize09({ selectedIdea: propIdea, onGoToPlanner }) {
+function HashemCustomize09({ selectedIdea: propIdea }) {
   const [options, setOptions] = useState(null);
   const [selectedIdea, setSelectedIdea] = useState(propIdea ?? null);
 
@@ -372,17 +371,14 @@ function HashemCustomize09({ selectedIdea: propIdea, onGoToPlanner }) {
               </section>
             </div>
 
-            {onGoToPlanner && (
-              <p className="mt-6">
-                <button
-                  type="button"
-                  onClick={onGoToPlanner}
-                  className="inline-flex min-h-11 cursor-pointer items-center justify-center rounded-lg border border-[#172B4D]/25 bg-white px-4 py-2 text-sm font-semibold text-[#172B4D] transition-colors hover:bg-[#E4D3C3]"
-                >
-                  شوف توزيعات الغرفة ←
-                </button>
-              </p>
-            )}
+            <p className="mt-6">
+              <a
+                href="space-planner.html"
+                className="inline-flex min-h-11 items-center justify-center rounded-lg border border-[#172B4D]/25 bg-white px-4 py-2 text-sm font-semibold text-[#172B4D] transition-colors hover:bg-[#E4D3C3]"
+              >
+                شوف توزيعات الغرفة ←
+              </a>
+            </p>
           </>
         )}
       </main>

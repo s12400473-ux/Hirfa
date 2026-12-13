@@ -1,5 +1,5 @@
-import logo from "./assets/hirfa-logo.png";
-import { apiImage, providerLink, useProjectMenu, useProfessionals } from "./professionals.js";
+import logo from "../hirfa-logo.png";
+import { apiImage, providerLink, useProjectMenu, useProfessionals } from "../js/professionals.js";
 
 export const buttonClass = "inline-flex min-h-10 items-center justify-center gap-2 rounded-lg px-3 py-2 " +
   "text-label-md font-semibold cursor-pointer disabled:cursor-not-allowed disabled:opacity-50";

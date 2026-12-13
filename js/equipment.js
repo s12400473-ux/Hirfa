@@ -2,7 +2,7 @@ import { useEffect, useState } from 'react';
 // Cordless Drill by HomeSpot HQ, CC BY 2.0.
 // https://commons.wikimedia.org/wiki/File:Cordless_Drill_(8559707469).jpg
 // https://creativecommons.org/licenses/by/2.0/
-import drillImage from './images/eq-01.jpg';
+import drillImage from '../eq-01.jpg';
 
 // تحميل المعدات وحفظ تقدير الاستئجار في السلة.
 

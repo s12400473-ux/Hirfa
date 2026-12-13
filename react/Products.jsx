@@ -1,6 +1,6 @@
 import { useRef, useState } from 'react';
-import { detailsUrl, filterCatalog, initialFilters, isFavorite, loadProducts, money, useApi, useFavorites } from './products.js';
-import logo from './images/hirfa-logo.png';
+import { detailsUrl, filterCatalog, initialFilters, isFavorite, loadProducts, money, useApi, useFavorites } from '../js/products.js';
+import logo from '../hirfa-logo.png';
 
 function ProductCard({ product, saved, onFavorite, disabled }) {
   const href = detailsUrl(product);

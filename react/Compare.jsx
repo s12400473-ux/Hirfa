@@ -1,5 +1,5 @@
 import { ActionNotice, HalaLayout, Icon, ResourceStatus, lightButton, mainButton } from "./Professionals.jsx";
-import { apiImage, providerLink, useCompare } from "./compare.js";
+import { apiImage, providerLink, useCompare } from "../js/compare.js";
 
 const layout = {
   1: "grid-cols-1",
