@@ -1,10 +1,7 @@
 import { useEffect, useRef, useState } from "react";
+import { apiBase } from "./services.js";
 
-const apiBase = (import.meta.env.VITE_API_BASE_URL || "http://127.0.0.1:3000").replace(/\/$/, "");
-
-export function apiImage(path) {
-  return path ? new URL(path, apiBase + "/").href : undefined;
-}
+export { apiImage } from "./services.js";
 
 export function providerLink(id) {
   return "professional-details.html?id=" + encodeURIComponent(id);

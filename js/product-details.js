@@ -1,8 +1,7 @@
 import { useEffect, useRef, useState } from 'react';
+import { apiBase as API_BASE, apiImage as assetUrl } from './services.js';
 
 // تحميل المنتج وخياراته وحفظه في السلة أو المفضلة.
-
-const API_BASE = (import.meta.env.VITE_API_BASE_URL || 'http://127.0.0.1:3000').replace(/\/$/, '');
 
 export async function request(path, { method = 'GET', body, signal } = {}) {
   const response = await fetch(API_BASE + path, {
@@ -19,9 +18,7 @@ export async function request(path, { method = 'GET', body, signal } = {}) {
   return response.json();
 }
 
-export function assetUrl(path) {
-  return path ? new URL(path, API_BASE + '/').href : undefined;
-}
+export { assetUrl };
 
 export function useApi(load, key = '') {
   const [attempt, setAttempt] = useState(0);

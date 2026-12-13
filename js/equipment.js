@@ -1,12 +1,11 @@
 import { useEffect, useState } from 'react';
+import { apiBase as API_BASE, apiImage as assetUrl } from './services.js';
 // Cordless Drill by HomeSpot HQ, CC BY 2.0.
 // https://commons.wikimedia.org/wiki/File:Cordless_Drill_(8559707469).jpg
 // https://creativecommons.org/licenses/by/2.0/
 import drillImage from '../eq-01.jpg';
 
 // تحميل المعدات وحفظ تقدير الاستئجار في السلة.
-
-const API_BASE = (import.meta.env.VITE_API_BASE_URL || 'http://127.0.0.1:3000').replace(/\/$/, '');
 
 export async function request(path, { method = 'GET', body, signal } = {}) {
   const response = await fetch(API_BASE + path, {
@@ -23,9 +22,7 @@ export async function request(path, { method = 'GET', body, signal } = {}) {
   return response.json();
 }
 
-export function assetUrl(path) {
-  return path ? new URL(path, API_BASE + '/').href : undefined;
-}
+export { assetUrl };
 
 export function useApi(load, key = '') {
   const [attempt, setAttempt] = useState(0);

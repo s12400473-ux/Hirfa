@@ -1,9 +1,14 @@
 import { useEffect, useState } from "react";
 
-export const apiBase = (import.meta.env.VITE_API_BASE_URL || "http://127.0.0.1:3000").replace(/\/$/, "");
+export const apiBase = new URL(
+  import.meta.env.VITE_API_BASE_URL || "http://127.0.0.1:3000",
+  window.location.origin
+).href.replace(/\/$/, "");
 
 export function apiImage(path) {
-  return path ? new URL(path, apiBase + "/").href : undefined;
+  if (!path) return undefined;
+  const imagePath = path.startsWith("/images/") ? path.slice(1) : path;
+  return new URL(imagePath, apiBase + "/").href;
 }
 
 export function useMockApi(path) {
