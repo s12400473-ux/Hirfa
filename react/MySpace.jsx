@@ -22,7 +22,7 @@ function ProjectCard({ project, page }) {
           {progress.percent === 100 ? "مكتمل" : progress.done ? "قيد المتابعة" : "مخطط"}
         </span>
       </div>
-      <div className="my-4 grid grid-cols-3 gap-3">
+      <div className="my-4 grid grid-cols-1 gap-3 sm:grid-cols-3">
         <div className="rounded-lg bg-surface-container-low p-3">
           <p className="text-label-sm text-on-surface-variant">الإنجاز</p>
           <ProjectProgress label="نسبة الإنجاز" percent={progress.percent} />
@@ -37,7 +37,7 @@ function ProjectCard({ project, page }) {
           <p className="text-label-lg text-primary">{money(project.budgetLimit ?? project.budget?.limit ?? 0)}</p>
         </div>
       </div>
-      <div className="flex gap-3">
+      <div className="flex flex-wrap gap-3">
         <a className={primaryButton} href={projectLink(project.id)}>فتح تفاصيل المشروع <Icon name="arrow_back" /></a>
         <button type="button" className={quietButton} disabled={page.action.pending} onClick={() => page.remove(project)}>حذف المشروع</button>
       </div>
@@ -73,7 +73,7 @@ export default function MySpace() {
         <a className={primaryButton} href="project-cart.html"><Icon name="shopping_bag" /> انتقل إلى السلة</a>
       </PageIntro>
       <div className="mb-5 flex flex-wrap items-center justify-between gap-4 rounded-xl bg-surface-container p-3">
-        <div className="flex gap-2" aria-label="أقسام مساحتي">
+        <div className="flex flex-wrap gap-2" aria-label="أقسام مساحتي">
           {tabs.map(tab => (
             <button key={tab.id} type="button" onClick={() => page.chooseTab(tab.id)} aria-pressed={page.tab === tab.id}
               disabled={page.action.pending} className={quietButton + " aria-pressed:bg-primary-container aria-pressed:text-white"}>
@@ -81,11 +81,11 @@ export default function MySpace() {
             </button>
           ))}
         </div>
-        <div className="flex gap-2">
-          <input type="search" className="rounded-lg border border-outline-variant bg-white px-3 py-2 text-body-sm"
+        <div className="flex w-full flex-wrap gap-2 sm:w-auto">
+          <input type="search" className="min-w-0 flex-1 rounded-lg border border-outline-variant bg-white px-3 py-2 text-body-sm"
             aria-label="بحث في القسم" placeholder="ابحث بالاسم" value={page.query} onChange={event => page.setQuery(event.target.value)} />
           {page.tab === "favorites" && (
-            <select className="rounded-lg border border-outline-variant bg-white px-3 py-2 text-body-sm"
+            <select className="max-w-full rounded-lg border border-outline-variant bg-white px-3 py-2 text-body-sm"
               aria-label="تصفية المفضلة" value={page.filter} onChange={event => page.setFilter(event.target.value)}>
               <option value="all">كل الأنواع</option>
               <option value="provider">مختصون وورش</option>
@@ -107,7 +107,7 @@ export default function MySpace() {
           )}
         </section>
       )}
-      <div className={page.tab === "projects" ? "space-y-4" : "grid grid-cols-3 gap-4"}>
+      <div className={page.tab === "projects" ? "space-y-4" : "grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3"}>
         {page.visibleItems.map(item => page.tab === "projects"
           ? <ProjectCard key={item.id} project={item} page={page} />
           : <FavoriteCard key={item.type + "-" + item.id} item={item} page={page} />)}

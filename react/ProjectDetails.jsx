@@ -3,7 +3,7 @@ import { ActionMessage, Icon, PageIntro, ProjectLayout, ProjectProgress, primary
 import { groups, lineTotal, money, useProjectDetails } from "../js/project-details.js";
 
 const card = "rounded-xl bg-surface-container p-5 print:border print:bg-white";
-const fieldClass = "w-full rounded-lg border border-outline-variant bg-surface-container-lowest px-3 py-2 text-body-md";
+const fieldClass = "w-full min-w-0 rounded-lg border border-outline-variant bg-surface-container-lowest px-3 py-2 text-body-md";
 
 function ProjectOverview({ project, total, unpriced }) {
   const specs = project.draft?.specifications;
@@ -20,21 +20,21 @@ function ProjectOverview({ project, total, unpriced }) {
       <section className={card}>
         <h2 className="mb-3 flex items-center gap-2 text-headline-sm text-primary"><Icon name="checklist_rtl" />بنود المشروع</h2>
         {(project.items ?? []).length ? (
-          <table className="w-full text-right text-body-sm">
+          <table className="w-full table-fixed text-right text-body-sm sm:table-auto [&_td]:wrap-anywhere [&_td]:p-2 [&_th]:p-2 sm:[&_td]:p-3 sm:[&_th]:p-3">
             <thead className="bg-surface-container-high text-primary">
-              <tr><th className="p-3">البند</th><th className="p-3">الكمية</th><th className="p-3">المجموع</th></tr>
+              <tr><th className="w-1/2 sm:w-auto">البند</th><th>الكمية</th><th>المجموع</th></tr>
             </thead>
             <tbody>
               {project.items.map(item => {
                 const price = lineTotal(item);
                 return (
                   <tr key={item.id} className="border-b border-outline-variant/45">
-                    <td className="p-3">
+                    <td>
                       <span className="block font-semibold">{item.name}</span>
                       <span className="text-label-sm text-on-surface-variant">{groups.find(group => group.type === item.type)?.title}</span>
                     </td>
-                    <td className="p-3">{item.quantity ?? 1}{item.type === "equipment" && " × " + (item.days ?? 1) + " يوم"}</td>
-                    <td className="p-3">{price === null ? "يحتاج تسعير" : money(price)}</td>
+                    <td>{item.quantity ?? 1}{item.type === "equipment" && " × " + (item.days ?? 1) + " يوم"}</td>
+                    <td>{price === null ? "يحتاج تسعير" : money(price)}</td>
                   </tr>
                 );
               })}
@@ -50,7 +50,7 @@ function ProjectOverview({ project, total, unpriced }) {
       {(labeledSpecs.length > 0 || plan?.roomWidthCm) && (
         <section className={card}>
           <h2 className="mb-3 flex items-center gap-2 text-headline-sm text-primary"><Icon name="architecture" />المواصفات والمساحة</h2>
-          <dl className="grid grid-cols-2 gap-3">
+          <dl className="grid grid-cols-1 gap-3 sm:grid-cols-2">
             {labeledSpecs.map(([label, value]) => (
               <div key={label} className="rounded-lg bg-surface-container-low p-3"><dt className="text-label-sm">{label}</dt><dd className="font-semibold">{value}</dd></div>
             ))}
@@ -114,7 +114,7 @@ export default function ProjectDetails() {
             <ProjectProgress label="نسبة الإنجاز الكلي" percent={page.progress.percent} />
             <p className="mt-2 text-body-sm text-on-surface-variant">{page.progress.done} من {page.progress.total} مهام مكتملة</p>
           </section>
-          <div className="grid grid-cols-[1.6fr_1fr] items-start gap-5">
+          <div className="grid grid-cols-1 items-start gap-5 lg:grid-cols-[minmax(0,1.6fr)_minmax(0,1fr)]">
             <ProjectOverview project={page.project} total={page.summary.total} unpriced={page.summary.unpriced} />
             <fieldset className="min-w-0 space-y-5" disabled={page.action.pending}>
               <CheckList title="مهام المشروع" items={page.form.tasks} onChange={id => page.toggleEntry("tasks", id)}>
@@ -130,7 +130,7 @@ export default function ProjectDetails() {
           <section className={card + " mt-5"}>
             <h2 className="mb-4 flex items-center gap-2 text-headline-sm text-primary"><Icon name="folder_shared" />بيانات المشروع وملاحظاتي</h2>
             <form noValidate onSubmit={page.save}>
-              <fieldset className="grid grid-cols-2 gap-4" disabled={page.action.pending}>
+              <fieldset className="grid min-w-0 grid-cols-1 gap-4 sm:grid-cols-2" disabled={page.action.pending}>
                 <label className="block space-y-1 text-label-lg">
                   اسم المشروع
                   <input className={fieldClass} name="title" value={page.form.title} onChange={page.changeField} />
@@ -139,12 +139,12 @@ export default function ProjectDetails() {
                   حد الميزانية (₪)
                   <input className={fieldClass} name="budgetLimit" type="number" min="0" step="0.01" value={page.form.budgetLimit} onChange={page.changeField} />
                 </label>
-                <label className="col-span-2 block space-y-1 text-label-lg">
+                <label className="col-span-full block space-y-1 text-label-lg">
                   ملاحظات المشروع
                   <textarea className={fieldClass + " block min-h-25 print:hidden"} name="notes" rows="3" value={page.form.notes} onChange={page.changeField} />
                   <span className="hidden whitespace-pre-wrap print:block">{page.form.notes || "—"}</span>
                 </label>
-                <div className="col-span-2 flex items-center gap-3 print:hidden">
+                <div className="col-span-full flex flex-wrap items-center gap-3 print:hidden">
                   <button className={primaryButton} type="submit" disabled={!page.edits || page.action.pending}>حفظ التعديلات</button>
                   {page.edits && <span className="text-body-sm text-on-surface-variant">في تعديلات بانتظار الحفظ.</span>}
                 </div>

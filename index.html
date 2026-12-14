@@ -112,6 +112,12 @@
       --font-headline-lg: "IBM Plex Sans Arabic", Arial, sans-serif;
       --font-headline-md: "IBM Plex Sans Arabic", Arial, sans-serif;
     }
+
+    @layer base {
+      .material-symbols-outlined {
+        @apply inline-block h-[1em] w-[1em] shrink-0 overflow-hidden align-middle;
+      }
+    }
   </style>
 </head>
 <body class="bg-surface font-page text-on-surface antialiased">

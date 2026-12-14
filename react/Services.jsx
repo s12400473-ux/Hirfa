@@ -199,9 +199,9 @@ function Services() {
       >
         تجاوز إلى المحتوى
       </a>
-      <header className="sticky top-0 z-50 bg-primary-container text-surface shadow-sm">
-        <div className="mx-auto flex h-16 max-w-7xl items-center justify-between gap-3 px-gutter">
-          <div className="flex min-w-0 items-center gap-5">
+      <header className="relative z-50 bg-primary-container text-surface shadow-sm lg:sticky lg:top-0">
+        <div className="mx-auto flex max-w-7xl flex-col items-center justify-between gap-3 px-4 py-3 lg:h-16 lg:flex-row lg:px-gutter lg:py-0">
+          <div className="flex min-w-0 flex-col items-center gap-2 lg:flex-row lg:gap-5">
             <a className="shrink-0" href="index.html">
               <img
                 src={logo}
@@ -211,7 +211,7 @@ function Services() {
                 alt="حِرفة HIRFA، الرئيسية"
               />
             </a>
-            <nav className="flex items-center gap-4" aria-label="التنقّل الرئيسي">
+            <nav className="flex flex-wrap items-center justify-center gap-1 lg:gap-4" aria-label="التنقّل الرئيسي">
               <a
                 className="rounded px-2 py-1 text-label-md font-bold text-white hover:text-white"
                 aria-current="page"
@@ -254,7 +254,7 @@ function Services() {
                 </button>
                 <div
                   id="project-tools"
-                  className={"absolute start-0 top-full z-50 mt-2 w-48 rounded-lg bg-surface-container p-2 " +
+                  className={"mt-2 w-48 rounded-lg bg-surface-container p-2 lg:absolute lg:start-0 lg:top-full lg:z-50 " +
                     "text-primary shadow-lg" + (menu === "project-tools" ? "" : " hidden")}
                 >
                   <a
@@ -307,7 +307,7 @@ function Services() {
       </header>
       <main className="w-full bg-surface min-h-[calc(100vh-140px)] flex-1" id="main">
         <div className="flex flex-col w-full">
-          <div className="relative overflow-hidden bg-primary-container text-surface py-space-xl px-gutter">
+          <div className="relative overflow-hidden bg-primary-container text-surface px-4 py-space-xl lg:px-gutter">
             <div
               className="absolute -top-24 -left-20 w-96 h-96 rounded-full bg-secondary/15 blur-3xl
                 pointer-events-none"
@@ -317,8 +317,8 @@ function Services() {
                 blur-2xl pointer-events-none"
             ></div>
             <div
-              className="max-w-7xl mx-auto flex items-end justify-between gap-space-lg
-                relative z-10"
+              className="relative z-10 mx-auto flex max-w-7xl flex-col items-start justify-between gap-space-lg
+                sm:flex-row sm:items-end"
             >
               <div className="flex flex-col gap-space-xs max-w-2xl">
                 <div className="flex items-center gap-space-xs text-secondary-container">
@@ -329,7 +329,7 @@ function Services() {
                     كتالوج الورش والخدمات المتخصصة
                   </span>
                 </div>
-                <h1 className="text-headline-xl font-bold text-surface">
+                <h1 className="text-headline-lg font-bold text-surface lg:text-headline-xl">
                   استكشف الخدمات
                 </h1>
                 <p className="font-body-lg text-body-lg text-tertiary-fixed-dim">
@@ -337,7 +337,7 @@ function Services() {
                 </p>
               </div>
               <div
-                className="flex items-center gap-space-md bg-surface-container-lowest/10 backdrop-blur px-space-md
+                className="flex shrink-0 items-center gap-space-md bg-surface-container-lowest/10 backdrop-blur px-space-md
                   py-space-sm rounded-xl"
               >
                 <div className="flex flex-col items-center">
@@ -351,18 +351,18 @@ function Services() {
               </div>
             </div>
           </div>
-          <div className="max-w-7xl mx-auto px-gutter w-full -mt-8 relative z-20">
+          <div className="relative z-20 mx-auto -mt-8 w-full max-w-7xl px-4 lg:px-gutter">
             <div
-              className="bg-surface-container-low shadow-xl rounded-xl p-space-lg flex flex-col
+              className="bg-surface-container-low shadow-xl rounded-xl p-4 sm:p-space-lg flex flex-col
                 gap-space-md"
             >
               <form
                 id="catalog-search"
                 role="search"
-                className="grid grid-cols-[2fr_1fr_1.15fr] items-start gap-3"
+                className="grid grid-cols-1 items-start gap-3 sm:grid-cols-2 lg:grid-cols-[2fr_1fr_1.15fr]"
                 onSubmit={preventSearchSubmit}
               >
-                <div className="flex min-w-0 items-center gap-2 rounded-lg bg-white px-3 py-2">
+                <div className="flex min-w-0 items-center gap-2 rounded-lg bg-white px-3 py-2 sm:col-span-2 lg:col-span-1">
                   <span
                     className="material-symbols-outlined text-[24px]! text-outline"
                     aria-hidden="true"
@@ -375,7 +375,7 @@ function Services() {
                     id="searchInput"
                     type="text"
                     aria-label="ابحث عن خدمة"
-                    placeholder="ابحث باسم الخدمة، خامة الخشب، التجهيز..."
+                    placeholder="ابحث عن خدمة أو خامة"
                     value={query}
                     onChange={updateQuery}
                   />
@@ -421,9 +421,9 @@ function Services() {
               )}
             </div>
           </div>
-          <section className="max-w-7xl mx-auto px-gutter w-full py-space-xl">
+          <section className="mx-auto w-full max-w-7xl px-4 py-space-xl lg:px-gutter">
             <ApiStatus request={serviceRequest} label="الخدمات" />
-            <div className="grid grid-cols-3 gap-space-lg" id="servicesGrid">
+            <div className="grid grid-cols-1 gap-space-lg sm:grid-cols-2 lg:grid-cols-3" id="servicesGrid">
               {cards}
             </div>
             {serviceRequest.data && cards.length === 0 && (

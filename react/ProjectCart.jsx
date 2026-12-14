@@ -34,10 +34,10 @@ export function ProjectLayout({ section, children }) {
   const accountButtonClass = "inline-flex min-h-10 cursor-pointer items-center rounded-lg border border-white/30 px-3 " +
     "text-label-md whitespace-nowrap hover:bg-white/10";
   return (
-    <div className="project-responsive-layout flex min-h-screen flex-col bg-surface font-page text-on-surface antialiased" onKeyDown={handleEscape}>
-      <header className="sticky top-0 z-50 print:hidden bg-primary-container text-surface shadow-sm">
-        <div className="mx-auto flex h-16 max-w-7xl items-center justify-between gap-3 px-gutter">
-          <div className="flex min-w-0 items-center gap-5">
+    <div className="flex min-h-screen flex-col bg-surface font-page text-on-surface antialiased" onKeyDown={handleEscape}>
+      <header className="relative z-50 bg-primary-container text-surface shadow-sm lg:sticky lg:top-0 print:hidden">
+        <div className="mx-auto flex max-w-7xl flex-col items-center justify-between gap-3 px-4 py-3 lg:h-16 lg:flex-row lg:px-gutter lg:py-0">
+          <div className="flex min-w-0 flex-col items-center gap-2 lg:flex-row lg:gap-5">
             <a className="shrink-0" href="index.html">
               <img
                 src={logo}
@@ -47,7 +47,7 @@ export function ProjectLayout({ section, children }) {
                 alt="حِرفة HIRFA، الرئيسية"
               />
             </a>
-            <nav className="flex items-center gap-4" aria-label="التنقّل الرئيسي">
+            <nav className="flex flex-wrap items-center justify-center gap-1 lg:gap-4" aria-label="التنقّل الرئيسي">
               <a
                 className="rounded px-2 py-1 text-label-md text-tertiary-fixed-dim hover:text-white"
                 href="services.html"
@@ -89,7 +89,7 @@ export function ProjectLayout({ section, children }) {
                 </button>
                 <div
                   id="project-tools"
-                  className={"absolute start-0 top-full z-50 mt-2 w-48 rounded-lg bg-surface-container p-2 " +
+                  className={"mt-2 w-48 rounded-lg bg-surface-container p-2 lg:absolute lg:start-0 lg:top-full lg:z-50 " +
                     "text-primary shadow-lg" + (menu === "project-tools" ? "" : " hidden")}
                 >
                   <a
@@ -143,25 +143,7 @@ export function ProjectLayout({ section, children }) {
           </div>
         </div>
       </header>
-      <style>{`
-        @media (max-width: 767px) {
-          .project-pages-main { padding: 1rem; min-width: 0; }
-          .project-pages-main > .grid { grid-template-columns: minmax(0, 1fr) !important; }
-          .project-pages-main .grid.grid-cols-3, .project-pages-main fieldset.grid-cols-2, .project-pages-main dl.grid-cols-2 { grid-template-columns: minmax(0, 1fr) !important; }
-          .project-pages-main article.grid { grid-template-columns: minmax(0, 1fr) !important; }
-          .project-pages-main article.grid > div:last-child { justify-content: flex-start; }
-          .project-pages-main table { width: 100%; table-layout: fixed; }
-          .project-pages-main th, .project-pages-main td { padding: .5rem; overflow-wrap: anywhere; }
-          .project-pages-main input, .project-pages-main select, .project-pages-main textarea { max-width: 100%; min-width: 0; }
-          .project-responsive-layout header > div { height: auto !important; min-height: 4rem; padding: .75rem 1rem; flex-wrap: wrap; }
-          .project-responsive-layout header nav { flex-wrap: wrap; gap: .25rem !important; }
-          .project-responsive-layout header nav a, .project-responsive-layout header nav button { padding-inline: .35rem !important; }
-          .project-responsive-layout header > div > div:last-child { flex-wrap: wrap; }
-          .project-responsive-layout footer > div { padding-inline: 1rem; flex-wrap: wrap; justify-content: center; }
-          .project-pages-main .mb-8.flex.items-start.justify-between { flex-wrap: wrap; gap: .75rem; }
-        }
-      `}</style>
-      <main className="project-pages-main mx-auto w-full max-w-7xl flex-1 px-gutter py-8 print:max-w-none print:p-0" id="main">
+      <main className="mx-auto w-full min-w-0 max-w-7xl flex-1 px-4 py-8 lg:px-gutter print:max-w-none print:p-0" id="main">
         <nav className="mb-5 flex items-center gap-2 text-body-sm text-on-surface-variant print:hidden" aria-label="مسار الصفحة">
           <a className="hover:text-secondary" href="index.html">الرئيسية</a>
           <Icon name="chevron_left" />
@@ -171,7 +153,7 @@ export function ProjectLayout({ section, children }) {
       </main>
       <footer className="w-full print:hidden bg-surface-container-low shadow-[0_-1px_8px_rgba(23,43,77,0.03)] py-space-xl">
         <div
-          className="max-w-7xl mx-auto px-gutter flex items-center justify-between gap-space-md"
+          className="mx-auto flex max-w-7xl flex-col items-center justify-between gap-space-md px-4 lg:flex-row lg:px-gutter"
         >
           <div className="flex items-center gap-space-md">
             <span className="font-headline-sm text-headline-sm text-primary font-bold">حِرفة</span>
@@ -210,9 +192,9 @@ export function ProjectLayout({ section, children }) {
 
 export function PageIntro({ title, description, children }) {
   return (
-    <div className="mb-8 flex items-start justify-between gap-6">
+    <div className="mb-8 flex flex-col items-start justify-between gap-3 sm:flex-row sm:gap-6">
       <div>
-        <h1 className="text-headline-xl text-primary">{title}</h1>
+        <h1 className="text-headline-lg text-primary lg:text-headline-xl">{title}</h1>
         {description && <p className="mt-1 text-body-md text-on-surface-variant">{description}</p>}
       </div>
       {children}
@@ -225,9 +207,9 @@ function Stepper({ label, value, onChange, disabled }) {
     <div className="space-y-1">
       <span className="block text-label-sm text-on-surface-variant">{label}</span>
       <div className="flex items-center rounded-lg bg-surface-container-low">
-        <button type="button" className={quietButton} aria-label={"تقليل " + label} disabled={disabled || value <= 1} onClick={() => onChange(-1)}>−</button>
+        <button type="button" className={quietButton + " min-h-10 min-w-10"} aria-label={"تقليل " + label} disabled={disabled || value <= 1} onClick={() => onChange(-1)}>−</button>
         <span className="min-w-10 px-2 text-center font-semibold" aria-live="polite">{value}</span>
-        <button type="button" className={quietButton} aria-label={"زيادة " + label} disabled={disabled || value >= 999} onClick={() => onChange(1)}>+</button>
+        <button type="button" className={quietButton + " min-h-10 min-w-10"} aria-label={"زيادة " + label} disabled={disabled || value >= 999} onClick={() => onChange(1)}>+</button>
       </div>
     </div>
   );
@@ -238,9 +220,9 @@ function CartLine({ item, page, icon }) {
   const price = lineTotal(item);
   const disabled = page.action.pending;
   return (
-    <article className="grid grid-cols-[1fr_auto] items-center gap-5 rounded-xl bg-surface-container-lowest p-4 shadow-sm">
+    <article className="grid grid-cols-1 items-center gap-3 rounded-xl bg-surface-container-lowest p-4 shadow-sm sm:gap-5 xl:grid-cols-[minmax(0,1fr)_auto]">
       <div className="flex min-w-0 gap-4">
-        <div className="flex h-22 w-25 shrink-0 items-center justify-center overflow-hidden rounded-lg bg-surface-container-high text-primary">
+        <div className="flex h-16 w-18 shrink-0 items-center justify-center overflow-hidden rounded-lg bg-surface-container-high text-primary sm:h-22 sm:w-25">
           {src ? <img className="h-full w-full object-cover" src={src} alt="" /> : <Icon name={icon} />}
         </div>
         <div>
@@ -252,7 +234,7 @@ function CartLine({ item, page, icon }) {
             aria-label={"حذف " + item.name} onClick={() => page.removeLine(item)}>حذف البند</button>
         </div>
       </div>
-      <div className="flex flex-wrap items-center justify-end gap-3">
+      <div className="flex flex-wrap items-center gap-3 xl:justify-end">
         <Stepper label="الكمية" value={item.quantity ?? 1} disabled={disabled}
           onChange={amount => page.changeLine(item, "quantity", amount)} />
         {item.type === "equipment" && (
@@ -281,7 +263,7 @@ export default function ProjectCart() {
         </section>
       )}
       {page.entries.length > 0 && (
-        <div className="grid grid-cols-[2.1fr_1fr] items-start gap-6">
+        <div className="grid grid-cols-1 items-start gap-6 lg:grid-cols-[minmax(0,2.1fr)_minmax(0,1fr)]">
           <div className="space-y-5">
             {groups.map(group => {
               const items = page.entries.filter(item => item.type === group.type);
@@ -294,7 +276,7 @@ export default function ProjectCart() {
               );
             })}
           </div>
-          <aside className="sticky top-22 rounded-xl bg-surface-container p-5">
+          <aside className="rounded-xl bg-surface-container p-5 lg:sticky lg:top-22">
             <h2 className="flex items-center gap-2 text-headline-sm text-primary"><Icon name="calculate" /> ملخص خطة المشروع</h2>
             <dl className="my-4 space-y-3">
               <div className="flex justify-between"><dt>عدد البنود</dt><dd>{page.count}</dd></div>
