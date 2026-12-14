@@ -11,4 +11,10 @@
     "username": "demo02",
     "password": "test456"
   }
+    {
+    "id": "user-03",
+    "name": "زائر حِرفة",
+    "username": "yanal",
+    "password": "yanal123"
+  }
 ]
