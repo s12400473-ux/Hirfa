@@ -50,7 +50,6 @@ module.exports = function handleVercelRequest(request, response) {
   request.url = "/" + resourcePath.replace(/^\/+/, "") + url.search;
   response.setHeader("Cache-Control", "no-store");
 
-  // بيانات العرض مشتركة. الكتابة من الموقع محصورة بالمساحات القابلة للتعديل.
   const resource = resourcePath.split("/").filter(Boolean)[0];
   const readOnly = ["GET", "HEAD", "OPTIONS"].includes(request.method);
   const editable = ["login", "draft", "plan", "budget", "compare", "cart", "favorites", "projects"];
