@@ -5,7 +5,6 @@ const jsonServer = require("json-server");
 const runningLocally = require.main === module;
 const data = runningLocally ? path.join(__dirname, "db.json") : structuredClone(require("./db.json"));
 const server = jsonServer.create();
-// حقول المعرّفات في حِرفة روابط بيانات. حذف عنصر من السلة أو المفضلة يبقى ضمن مجموعته.
 const router = jsonServer.router(data, {
   foreignKeySuffix: "_ref",
 });
