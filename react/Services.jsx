@@ -1,5 +1,5 @@
 import logo from "../hirfa-logo.png";
-import { arabicNumber, detailLink, apiImage, sortOptions, useServicesPage } from "../js/services.js";
+import { arabicNumber, detailLink, apiImage, useServicesPage } from "../js/services.js";
 
 export function ApiStatus({ request, label, errorMessage }) {
   if (request.loading) {
@@ -171,7 +171,7 @@ function ServiceCard({ service }) {
 function Services() {
   const {
     serviceRequest, cityRequest, categoryRequest, services, matches, categories, cityOptions,
-    query, updateQuery, preventSearchSubmit, category, setCategory, city, selectCity, sort, selectSort,
+    query, updateQuery, preventSearchSubmit, category, setCategory, city, selectCity,
     menu, toggleMenu, handleEscape, resetFilters, hasFilters
   } = useServicesPage();
 
@@ -359,7 +359,7 @@ function Services() {
               <form
                 id="catalog-search"
                 role="search"
-                className="grid grid-cols-[2fr_1fr_1.15fr] items-start gap-3"
+                className="grid grid-cols-1 sm:grid-cols-[2fr_1fr] items-start gap-3"
                 onSubmit={preventSearchSubmit}
               >
                 <div className="flex min-w-0 items-center gap-2 rounded-lg bg-white px-3 py-2">
@@ -383,9 +383,6 @@ function Services() {
                 <ChoiceMenu name="city" icon="location_on"
                   options={cityOptions} value={city} open={menu === "city-choice-options"}
                   onToggle={() => toggleMenu("city-choice-options")} onSelect={selectCity} />
-                <ChoiceMenu name="sort" icon="sort"
-                  options={sortOptions} value={sort} open={menu === "sort-choice-options"}
-                  onToggle={() => toggleMenu("sort-choice-options")} onSelect={selectSort} />
               </form>
               <ApiStatus request={cityRequest} label="المدن" />
               <ApiStatus request={categoryRequest} label="تصنيفات الخدمات" />
@@ -414,11 +411,6 @@ function Services() {
                   </button>
                 )}
               </div>
-              {(sort === "price-asc" || sort === "price-desc") && (
-                <p id="price-notice" className="text-body-sm text-on-surface-variant">
-                  الترتيب حسب الرقم الظاهر. وحدات التقدير تختلف والخدمات التي تحتاج تسعيراً تظهر في النهاية.
-                </p>
-              )}
             </div>
           </div>
           <section className="max-w-7xl mx-auto px-gutter w-full py-space-xl">

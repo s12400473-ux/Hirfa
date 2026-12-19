@@ -80,35 +80,6 @@ export function serviceMatches(service, query, homeSearch = false) {
   return text.includes(query.trim());
 }
 
-export const sortOptions = [
-  {
-    "value": "",
-    "label": "الترتيب الافتراضي"
-  },
-  {
-    "value": "price-asc",
-    "label": "التقدير من الأقل للأعلى"
-  },
-  {
-    "value": "price-desc",
-    "label": "التقدير من الأعلى للأقل"
-  },
-  {
-    "value": "newest",
-    "label": "الأحدث أولاً"
-  }
-];
-
-function compareServices(first, second, order) {
-  if (order === "newest") {
-    return second.added.localeCompare(first.added);
-  }
-  if (first.price === null && second.price === null) return 0;
-  if (first.price === null) return 1;
-  if (second.price === null) return -1;
-  return order === "price-asc" ? first.price - second.price : second.price - first.price;
-}
-
 export function useMenu() {
   const [menu, setMenu] = useState("");
 
@@ -132,7 +103,6 @@ export function useServicesPage() {
   const [query, setQuery] = useState("");
   const [category, setCategory] = useState("all");
   const [city, setCity] = useState("");
-  const [sort, setSort] = useState("");
 
   const serviceRequest = useMockApi("/services");
   const cityRequest = useMockApi("/cities");
@@ -154,17 +124,10 @@ export function useServicesPage() {
     document.getElementById("city-choice")?.focus();
   }
 
-  function selectSort(value) {
-    setSort(value);
-    setMenu("");
-    document.getElementById("sort-choice")?.focus();
-  }
-
   function resetFilters() {
     setQuery("");
     setCategory("all");
     setCity("");
-    setSort("");
     setMenu("");
     document.getElementById("searchInput")?.focus();
   }
@@ -177,10 +140,6 @@ export function useServicesPage() {
       matches.push(service);
     }
   }
-  // matches is a new array, so sorting it does not change the original catalog.
-  if (sort !== "") {
-    matches.sort((a, b) => compareServices(a, b, sort));
-  }
 
   function updateQuery(event) {
     setQuery(event.target.value);
@@ -190,11 +149,11 @@ export function useServicesPage() {
     event.preventDefault();
   }
 
-  const hasFilters = Boolean(query.trim() || city || sort || category !== "all");
+  const hasFilters = Boolean(query.trim() || city || category !== "all");
 
   return {
     serviceRequest, cityRequest, categoryRequest, services, matches, categories, cityOptions,
-    query, updateQuery, preventSearchSubmit, category, setCategory, city, selectCity, sort, selectSort,
+    query, updateQuery, preventSearchSubmit, category, setCategory, city, selectCity,
     menu, toggleMenu, handleEscape, resetFilters, hasFilters
   };
 }
